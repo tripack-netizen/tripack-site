@@ -2512,21 +2512,31 @@ function field(k, ex){
   const req = k === "org" ? ' <span class="req">*</span>' : "";
   return `<div class="field${wide ? " full" : ""}">${t === "chips" ? `<span class="label">${escH(label)}</span>` : `<label for="${id}">${escH(label)}${req}</label>`}${input}</div>`;
 }
-function openInq(key){
+function typeSeg(key){
+  const pre = key.slice(0, 2), keys = Object.keys(INQ_FORMS).filter(k => k.startsWith(pre));
+  return `<div class="field full"><span class="label">의뢰 유형 <span class="req">*</span></span><div class="chips" role="radiogroup" aria-label="의뢰 유형">${keys.map(k =>
+    `<label><input type="radio" name="iq-type" value="${k}"${k === key ? " checked" : ""}><span>${escH(INQ_FORMS[k][1].replace(/ 문의$/, ""))}</span></label>`).join("")}</div></div>`;
+}
+function openInq(key, keep){
   const f = INQ_FORMS[key]; if (!f) return;
+  const saved = {};
+  if (keep) ["name", "tel", "msg", "org", "dest", "people"].forEach(k => { const el = q("iq-" + k); if (el && el.value) saved[k] = el.value; });
   cur = key;
   q("inq-kicker").textContent = f[0]; q("inq-title").textContent = f[1]; q("inq-desc").textContent = f[2];
   const personal = key.startsWith("p-");
-  form.innerHTML = f[3].map(k => field(k, f[4])).join("") + `<div class="sep"></div>
+  form.innerHTML = typeSeg(key) + f[3].map(k => field(k, f[4])).join("") + `<div class="sep"></div>
     <div class="field"><label for="iq-name">${personal ? "성함" : "담당자 성함"} <span class="req">*</span></label><input type="text" id="iq-name" autocomplete="name" placeholder="예: 홍길동"></div>
     <div class="field"><label for="iq-tel">연락처 <span class="req">*</span></label><input type="tel" id="iq-tel" autocomplete="tel" inputmode="tel" placeholder="예: 010-1234-5678"></div>
     <div class="field full"><label for="iq-msg">요청사항</label><textarea id="iq-msg" rows="3" placeholder="${escH(f[5] || "")}"></textarea></div>
     <div class="hp" aria-hidden="true"><label for="iq-hp">비워 두세요</label><input type="text" id="iq-hp" tabindex="-1" autocomplete="off"></div>
     <label class="consent full" for="iq-agree"><input type="checkbox" id="iq-agree"><span>문의 상담을 위해 ${personal ? "성함" : "회사·단체명, 담당자 성함"}, 연락처(필수)와 입력한 내용을 수집하며 상담 종료 후 1년간 보관합니다. 문의 내용은 사이트에 공개하지 않습니다. 동의하지 않으면 문의할 수 없습니다. <a href="privacy.html" target="_blank" rel="noopener">개인정보 처리방침 보기</a> <span class="req">*</span></span></label>
     <div class="form-actions full"><button class="btn btn-primary" type="submit" id="iq-submit">문의 보내기</button><p class="form-status" id="iq-status" role="status"></p></div>`;
+  Object.entries(saved).forEach(([k, v]) => { const el = q("iq-" + k); if (el) el.value = v; });
+  form.querySelectorAll('input[name="iq-type"]').forEach(r => r.addEventListener("change", () => { openInq(r.value, true); const c = form.querySelector('input[name="iq-type"]:checked'); if (c) c.focus(); }));
+  if (keep) return;
   form.hidden = false; q("inq-done").hidden = true;
-  if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
-  const first = form.querySelector("input:not([type=checkbox]),select,textarea"); if (first) first.focus();
+  if (dlg.showModal && !dlg.open) dlg.showModal(); else dlg.setAttribute("open", "");
+  const first = form.querySelector("input:not([type=checkbox]):not([type=radio]),select,textarea"); if (first) first.focus();
 }
 const closeInq = () => { if (dlg.close) dlg.close(); else dlg.removeAttribute("open"); };
 q("inq-x").addEventListener("click", closeInq); q("inq-close2").addEventListener("click", closeInq);
@@ -2547,7 +2557,7 @@ form.addEventListener("submit", async e => {
   if (!name) return err("성함을 적어 주세요.", q("iq-name"));
   if (!tel) return err("연락처를 적어 주세요.", q("iq-tel"));
   if (!q("iq-agree").checked) return err("개인정보 수집에 동의해 주세요.");
-  const lines = ["[" + f[1] + "]"];
+  const lines = ["[" + f[1] + "]", "의뢰 유형: " + f[1].replace(/ 문의$/, "")];
   f[3].forEach(k => { const v = val(k); if (v) lines.push(INQ_F[k][1] + ": " + v); });
   const from = new URLSearchParams(location.search).get("from"); if (from) lines.push("유입: " + from);
   const msg = q("iq-msg").value.trim();

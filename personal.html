@@ -1681,40 +1681,36 @@ dialog.inq::backdrop{background:rgba(11,23,54,.55);backdrop-filter:blur(2px)}
 .inq-done h3{font-size:20px}
 .inq-done pre{margin:0;white-space:pre-wrap;font:400 14px/1.7 var(--font);background:var(--bg-soft);padding:16px 18px;border-radius:14px}
 @media (max-width:620px){.inq-head,.inq-body{padding-inline:18px}.inq .form{grid-template-columns:1fr}}
-:root,:root[data-theme="dark"]{--bg:#FBF3EA; --bg-soft:#F5E8DA; --bg-tint:#F1E1CF; --line:#EADBC9; --line-strong:#D9C4AC; --fg:#243B60; --fg-2:#4E5D7C; --fg-3:#7F8AA2; --accent:#DF6B4F; --accent-ink:#C8553A; --btn-bg:#243B60; --btn-fg:#FFFFFF; --chip-bg:#FFFFFF; --ink:#243B60; --shadow-lg:0 30px 60px -30px rgba(36,59,96,.35),0 10px 20px -12px rgba(36,59,96,.12); --shadow-sm:0 1px 2px rgba(36,59,96,.06),0 4px 12px -6px rgba(36,59,96,.14); color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--bg:#FBF3EA; --bg-soft:#F5E8DA; --bg-tint:#F1E1CF; --line:#EADBC9; --line-strong:#D9C4AC; --fg:#243B60; --fg-2:#4E5D7C; --fg-3:#7F8AA2; --accent:#DF6B4F; --accent-ink:#C8553A; --btn-bg:#243B60; --btn-fg:#FFFFFF; --chip-bg:#FFFFFF; --ink:#243B60; --shadow-lg:0 30px 60px -30px rgba(36,59,96,.35),0 10px 20px -12px rgba(36,59,96,.12); --shadow-sm:0 1px 2px rgba(36,59,96,.06),0 4px 12px -6px rgba(36,59,96,.14); color-scheme:light}}
-body{background:var(--bg)}
+
 .tbd{display:inline-block;padding:2px 8px;border-radius:6px;background:#FFDCCF;color:#A8381C;font-size:12px;font-weight:800;letter-spacing:0;vertical-align:2px;margin-left:6px;white-space:nowrap;font-style:normal}
 .pv-bar{position:sticky;top:0;z-index:60;background:#A8381C;color:#fff;text-align:center;font-size:13px;font-weight:600;padding:8px 12px}
-.head{background:color-mix(in srgb,var(--bg) 88%,transparent)}
 .logo{color:var(--fg)}
-.ph{padding:56px 0 0;overflow:hidden}
+.ph{padding:56px 0 0;overflow:hidden;color-scheme:light;--fg:#0B1736;--fg-2:#2C3657;--accent-ink:#0B1736;color:#0B1736;background:radial-gradient(700px 420px at 22% 18%,rgba(255,236,170,.9),transparent 70%),linear-gradient(165deg,#FFD54F 0%,#F7B500 55%,#F0A400 100%)}
 .ph .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center;padding-bottom:64px}
 .ph-copy{display:grid;gap:22px}
 .ph-tag{display:flex;align-items:center;gap:14px;font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--fg)}
-.ph-tag::after{content:"";flex:1;max-width:160px;height:1px;background:#D8B98A}
+.ph-tag::after{content:"";flex:1;max-width:160px;height:1px;background:rgba(11,23,54,.3)}
 .ph h1{font-size:clamp(34px,5vw,58px);line-height:1.22;letter-spacing:-.045em;color:var(--fg)}
-.ph h1 em{font-style:normal;color:var(--accent)}
+.ph h1 em{font-style:normal;background:linear-gradient(transparent 68%,rgba(255,255,255,.75) 68%);padding:0 .06em}
 .ph .lead{color:var(--fg-2);max-width:30em}
 .ph-cta{display:flex;flex-wrap:wrap;gap:12px}
-.btn-coral{background:var(--accent);color:#fff}
-.btn-coral:hover{background:#D35E42}
+.btn-coral{background:#0B1736;color:#fff}
+.btn-coral:hover{background:#13244F}
 .btn-ka{background:#FEE500;color:#191600}
 .btn-ka:hover{background:#FDD800}
 .ph-art{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.ph-art img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:18px;box-shadow:var(--shadow-lg);display:block}
+.ph-art img{border:4px solid #fff;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:18px;box-shadow:var(--shadow-lg);display:block}
 .ph-art img:nth-child(2),.ph-art img:nth-child(4){transform:translateY(28px)}
-.band{background:#243B60;color:#fff;text-align:center;font-weight:700;font-size:17px;letter-spacing:-.01em;padding:16px}
+.band{background:#0B1736;color:#fff;text-align:center;font-weight:700;font-size:17px;letter-spacing:-.01em;padding:16px}
 @media (max-width:900px){.ph .wrap{grid-template-columns:1fr;gap:36px;padding-bottom:56px}.ph{padding-top:36px}}
-.psec{padding-block:88px}
 .psec.alt{background:var(--bg-soft)}
-@media (max-width:820px){.psec{padding-block:64px}}
 .sgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 @media (max-width:980px){.sgrid{grid-template-columns:1fr 1fr}}
 @media (max-width:620px){.sgrid{grid-template-columns:1fr}}
-.scard{display:grid;gap:12px;align-content:start;padding:28px;border-radius:var(--r-lg);background:#fff;border:1px solid var(--line)}
-.scard i.ic{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:#FCE3DA;color:var(--accent-ink)}
-.scard i.ic svg{width:26px;height:26px}
+.scard{display:grid;gap:12px;align-content:start;padding:28px;border-radius:var(--r-lg);background:var(--bg-soft);border:1px solid var(--line)}
+.scard i.ic{display:grid;place-items:center;width:56px;height:56px;border-radius:16px;background:#FFD54F;color:#0B1736}
+.scard i.ic svg{width:28px;height:28px}
+.scard i.ic svg .o{stroke:#E2551A}
 .scard h3{font-size:20px;letter-spacing:-.03em}
 .scard p{color:var(--fg-2);font-size:15px;line-height:1.7}
 .scard .price{margin-top:4px;display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:14px;border-top:1px dashed var(--line-strong);font-size:14px;font-weight:600;color:var(--fg-2)}
@@ -1723,42 +1719,42 @@ body{background:var(--bg)}
 .dest{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
 @media (max-width:1100px){.dest{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:700px){.dest{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-18px;padding:0 18px 10px;gap:12px}.dest .dc{flex:0 0 72%;scroll-snap-align:start}}
-.dc{display:grid;grid-template-rows:auto 1fr;border-radius:18px;overflow:hidden;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--fg);transition:transform .2s ease,box-shadow .2s ease}
+.dc{display:grid;grid-template-rows:auto 1fr;border-radius:18px;overflow:hidden;background:var(--bg);border:1px solid var(--line);text-decoration:none;color:var(--fg);transition:transform .2s ease,box-shadow .2s ease}
 .dc:hover,.dc:focus-visible{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
 .dc img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block}
 .dc div{padding:14px 16px 18px;display:grid;gap:4px}
 .dc small{font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--fg-3)}
 .dc b{font-size:16px;line-height:1.4;letter-spacing:-.03em}
-.dc b em{font-style:normal;color:var(--accent)}
+.dc b em{font-style:normal;color:var(--accent-ink)}
 .dest-note{margin-top:18px;font-size:14px;color:var(--fg-3)}
 .psteps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
 @media (max-width:900px){.psteps{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.psteps{grid-template-columns:1fr}}
-.psteps li{counter-increment:s;display:grid;gap:8px;align-content:start;padding:24px;border-radius:var(--r-md);background:#fff;border:1px solid var(--line)}
-.psteps li::before{content:"STEP 0" counter(s);font-weight:800;font-size:13px;color:var(--accent-ink)}
+.psteps li{counter-increment:s;display:grid;gap:8px;align-content:start;padding:24px;border-radius:var(--r-md);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14)}
+.psteps li::before{content:"STEP 0" counter(s);font-weight:800;font-size:13px;color:#FF9466}
 .psteps b{font-size:18px;letter-spacing:-.02em}
-.psteps span{font-size:14px;color:var(--fg-2);line-height:1.6}
+.psteps b{color:#fff}
+.psteps span{font-size:14px;color:#AEB9D6;line-height:1.6}
 .info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
 @media (max-width:820px){.info{grid-template-columns:1fr}}
-.info div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:18px 0;border-top:1px solid var(--line-strong)}
+.info div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding:18px 0;border-top:1px solid var(--line)}
 .info dt{font-weight:700}
 .info dd{margin:0;color:var(--fg-2);font-size:15px;line-height:1.65}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips label{position:relative}
 .chips input{position:absolute;opacity:0;inset:0}
-.chips span{display:inline-flex;align-items:center;min-height:42px;padding:0 15px;border-radius:999px;border:1px solid var(--line-strong);background:#fff;font-size:15px;font-weight:600;cursor:pointer}
-.chips input:checked + span{background:var(--fg);color:#fff;border-color:var(--fg)}
+.chips span{display:inline-flex;align-items:center;min-height:42px;padding:0 15px;border-radius:999px;border:1px solid var(--line-strong);background:var(--bg);font-size:15px;font-weight:600;cursor:pointer}
+.chips input:checked + span{background:var(--ink);color:#fff;border-color:var(--ink)}
 .chips input:focus-visible + span{outline:2px solid var(--accent);outline-offset:2px}
 .pform-wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:56px;align-items:start}
 @media (max-width:900px){.pform-wrap{grid-template-columns:1fr;gap:28px}}
 .pform-side{display:grid;gap:16px;align-content:start}
 .pform-side .kicker{counter-increment:sec}
 .pform-side .btn{width:100%}
-.pform{padding:32px;border-radius:var(--r-lg);background:#fff;border:1px solid var(--line)}
+.pform{padding:32px;border-radius:var(--r-lg);background:var(--bg);border:1px solid var(--line);box-shadow:var(--shadow-sm)}
 @media (max-width:620px){.pform{padding:22px 18px}}
-.field input,.field select,.field textarea{width:100%;background:#fff}
+.field input,.field select,.field textarea{width:100%}
 .hp{position:absolute;left:-9999px}
-.done{background:#fff}
 
 </style>
 </head>
@@ -1806,12 +1802,12 @@ body{background:var(--bg)}
         <p class="lead">필요한 것만 골라도, 처음부터 끝까지 전부 맡기셔도 됩니다.</p>
       </div>
       <div class="sgrid">
-        <article class="scard"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13.5l18-6.5-3 9-6-2-3 4.5-1-5.5z"/></svg></i><h3>항공·호텔 예약 상담</h3><p>일정과 예산에 맞는 항공편과 숙소를 찾아 비교해 드리고, 예약까지 도와 드립니다.</p><div class="price"><span>요금 · 일정 <b>문의</b></span><button type="button" class="ask-btn" data-inq="p-flight">문의하기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button></div></article>
-        <article class="scard"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h3M4 12h3M4 18h3M10 6h10M10 12h10M10 18h6"/></svg></i><h3>일정·동선 짜기</h3><p>도시 간 이동, 기차·현지 교통, 숙소 위치까지 무리 없는 동선으로 일정을 함께 짭니다.</p><div class="price"><span>요금 · 일정 <b>문의</b></span><button type="button" class="ask-btn" data-inq="p-plan">문의하기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button></div></article>
-        <article class="scard"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3 2.2-5 5-5s5 2 5 5M14 20c0-2.4 1.4-4 3-4s3 1.6 3 4"/></svg></i><h3>부모님·친구와 함께</h3><p>부모님 동반이면 걷는 거리와 쉬는 시간까지, 친구 여행이면 취향에 맞는 코스로 준비합니다.</p><div class="price"><span>요금 · 일정 <b>문의</b></span><button type="button" class="ask-btn" data-inq="p-with">문의하기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button></div></article>
-        <article class="scard"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="7"/><path d="M12 9.5V13l2.5 1.5M9.5 3h5"/></svg></i><h3>급하게 떠나는 여행</h3><p>출발이 얼마 남지 않았어도 괜찮습니다. 상담부터 빠르게 시작합니다.</p><div class="price"><span>요금 · 일정 <b>문의</b></span><button type="button" class="ask-btn" data-inq="p-rush">문의하기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button></div></article>
-        <article class="scard"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="2.5"/><path d="M9 8V5.5a3 3 0 0 1 6 0V8M9 13h6"/></svg></i><h3>공항 샌딩 · 준비물</h3><p>출국 날 공항에서 필요한 준비물을 직접 전달하고, 여행지에 맞는 준비물 키트도 챙겨 드립니다.</p><div class="price"><span>요금 · 일정 <b>문의</b></span><button type="button" class="ask-btn" data-inq="p-send">문의하기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button></div></article>
-        <article class="scard"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 3.5L16 11H5"/></svg></i><h3>단체·모임 여행 인솔</h3><p>동호회·모임 단체여행은 인솔자 동행과 현지 일정 준비까지 맡아 드립니다.</p><div class="price"><span>요금 · 일정 <b>문의</b></span><button type="button" class="ask-btn" data-inq="p-guide">문의하기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button></div></article>
+        <article class="scard"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13.5l18-6.5-3 9-6-2-3 4.5-1-5.5z"/><path class="o" d="M12 14.5l9-7.5"/></svg></i><h3>항공·호텔 예약 상담</h3><p>일정과 예산에 맞는 항공편과 숙소를 찾아 비교해 드리고, 예약까지 도와 드립니다.</p><div class="price"><span>요금 · 일정 <b>문의</b></span><button type="button" class="ask-btn" data-inq="p-flight">문의하기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button></div></article>
+        <article class="scard"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="o" d="M4 6h3M4 12h3M4 18h3"/><path d="M10 6h10M10 12h10M10 18h6"/></svg></i><h3>일정·동선 짜기</h3><p>도시 간 이동, 기차·현지 교통, 숙소 위치까지 무리 없는 동선으로 일정을 함께 짭니다.</p><div class="price"><span>요금 · 일정 <b>문의</b></span><button type="button" class="ask-btn" data-inq="p-plan">문의하기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button></div></article>
+        <article class="scard"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3 2.2-5 5-5s5 2 5 5"/><path class="o" d="M14 20c0-2.4 1.4-4 3-4s3 1.6 3 4"/></svg></i><h3>부모님·친구와 함께</h3><p>부모님 동반이면 걷는 거리와 쉬는 시간까지, 친구 여행이면 취향에 맞는 코스로 준비합니다.</p><div class="price"><span>요금 · 일정 <b>문의</b></span><button type="button" class="ask-btn" data-inq="p-with">문의하기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button></div></article>
+        <article class="scard"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="7"/><path class="o" d="M12 9.5V13l2.5 1.5"/><path d="M9.5 3h5"/></svg></i><h3>급하게 떠나는 여행</h3><p>출발이 얼마 남지 않았어도 괜찮습니다. 상담부터 빠르게 시작합니다.</p><div class="price"><span>요금 · 일정 <b>문의</b></span><button type="button" class="ask-btn" data-inq="p-rush">문의하기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button></div></article>
+        <article class="scard"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="2.5"/><path d="M9 8V5.5a3 3 0 0 1 6 0V8"/><path class="o" d="M9 13h6"/></svg></i><h3>공항 샌딩 · 준비물</h3><p>출국 날 공항에서 필요한 준비물을 직접 전달하고, 여행지에 맞는 준비물 키트도 챙겨 드립니다.</p><div class="price"><span>요금 · 일정 <b>문의</b></span><button type="button" class="ask-btn" data-inq="p-send">문의하기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button></div></article>
+        <article class="scard"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4"/><path class="o" d="M5 4h11l-2 3.5L16 11H5"/></svg></i><h3>단체·모임 여행 인솔</h3><p>동호회·모임 단체여행은 인솔자 동행과 현지 일정 준비까지 맡아 드립니다.</p><div class="price"><span>요금 · 일정 <b>문의</b></span><button type="button" class="ask-btn" data-inq="p-guide">문의하기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button></div></article>
       </div>
     </div>
   </section>
@@ -1839,7 +1835,7 @@ body{background:var(--bg)}
     </div>
   </section>
 
-  <section class="psec" id="how" aria-labelledby="how-title">
+  <section class="psec process" id="how" aria-labelledby="how-title">
     <div class="wrap">
       <div class="sec-head">
         <span class="kicker">진행 방법</span>
@@ -1851,7 +1847,17 @@ body{background:var(--bg)}
         <li><b>예약 · 준비</b><span>확정한 내용으로 예약을 진행하고 필요한 준비물을 챙깁니다.</span></li>
         <li><b>출발</b><span>필요하면 출국 날 공항에서 직접 전달해 드립니다.</span></li>
       </ol>
-      <dl class="info" style="margin-top:48px" id="guide">
+
+    </div>
+  </section>
+
+  <section class="psec" id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">이용 안내</span>
+        <h2 class="h-sec" id="guide-title">신청 전에 확인해 주세요</h2>
+      </div>
+      <dl class="info" id="guide">
         <div><dt>상담 비용</dt><dd><a class="ask-link" href="#apply">문의</a></dd></div>
         <div><dt>예약 수수료</dt><dd><a class="ask-link" href="#apply">문의</a></dd></div>
         <div><dt>취소 · 환불</dt><dd>항공권과 숙소는 각 항공사·숙소의 취소 규정을 따릅니다. 자세한 내용은 <a class="ask-link" href="#apply">문의</a></dd></div>

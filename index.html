@@ -1141,15 +1141,15 @@ section{padding-block:128px}
 .extra h3 small{display:block;margin-top:4px;font-size:13px;font-weight:500;letter-spacing:0;color:var(--fg-3)}
 .extra div b{display:block;font-weight:650;margin-bottom:4px}
 .extra div p{color:var(--fg-2);font-size:15px}
-.svc-solo{margin-top:24px;display:grid;grid-template-columns:80px minmax(0,1fr) auto;gap:22px;align-items:center;padding:20px 28px 20px 20px;border-radius:var(--r-lg);background:#FBF3EA;border:1px solid #EADBC9;color:#243B60;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease;color-scheme:light}
+.svc-solo{margin-top:24px;display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:22px;align-items:center;padding:24px 28px;border-radius:var(--r-lg);background:var(--bg-soft);color:var(--fg);text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
 .svc-solo:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
-.svc-solo img{width:80px;height:80px;border-radius:16px;object-fit:cover}
-.svc-solo small{display:block;font-size:13px;font-weight:700;color:#C8553A}
+.svc-solo > svg{width:64px;height:64px}
+.svc-solo small{display:block;font-size:13px;font-weight:700;color:var(--accent-ink)}
 .svc-solo b{display:block;font-size:clamp(18px,1.8vw,22px);font-weight:800;letter-spacing:-.03em;margin-top:2px}
-.svc-solo span{display:block;font-size:15px;color:#4E5D7C;margin-top:4px}
-.svc-solo em{display:inline-flex;align-items:center;gap:8px;font-style:normal;font-weight:700;white-space:nowrap;padding:12px 18px;border-radius:12px;background:#DF6B4F;color:#fff}
+.svc-solo span{display:block;font-size:15px;color:var(--fg-2);margin-top:4px}
+.svc-solo em{display:inline-flex;align-items:center;gap:8px;font-style:normal;font-weight:700;white-space:nowrap;padding:14px 20px;border-radius:14px;background:var(--orange);color:#0B1736}
 .svc-solo em svg{width:18px;height:18px}
-@media (max-width:720px){.svc-solo{grid-template-columns:64px minmax(0,1fr);padding:18px}.svc-solo img{width:64px;height:64px}.svc-solo em{grid-column:1/-1;justify-content:center}}
+@media (max-width:720px){.svc-solo{grid-template-columns:52px minmax(0,1fr);padding:20px}.svc-solo > svg{width:52px;height:52px}.svc-solo em{grid-column:1/-1;justify-content:center}}
 .svc-trip{margin-top:24px;display:grid;gap:18px;padding:28px 32px;border-radius:var(--r-lg);border:1px solid var(--line)}
 .svc-trip h3{font-size:20px;letter-spacing:-.03em;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
 .svc-trip h3 small{font-size:13px;font-weight:600;color:var(--fg-3);letter-spacing:0}
@@ -1774,7 +1774,7 @@ main{counter-reset:sec}
         </ul>
       </div>
       <a class="svc-solo" href="personal.html">
-        <img src="assets/trip/singapore.jpg" width="96" height="96" alt="" loading="lazy">
+        <svg viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="20" fill="#FFD54F"/><rect x="23" y="26" width="26" height="26" rx="5" fill="none" stroke="#0B1736" stroke-width="2.2"/><path d="M31 26v-4a5 5 0 0 1 10 0v4" fill="none" stroke="#0B1736" stroke-width="2.2"/><path d="M28 56h2M42 56h2" stroke="#0B1736" stroke-width="2.2" stroke-linecap="round"/><path d="M30 38h12" stroke="#E2551A" stroke-width="2.2" stroke-linecap="round"/></svg>
         <div><small>NEW · 개인 · 가족 · 친구</small><b>개인 여행도, 필요한 건 다 도와 드려요</b><span>항공·호텔 예약, 일정·교통 상담, 공항 샌딩과 준비물까지 트립팩이 함께 준비합니다.</span></div>
         <em>개인 여행 서비스<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></em>
       </a>

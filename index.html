@@ -1141,6 +1141,16 @@ section{padding-block:128px}
 .extra h3 small{display:block;margin-top:4px;font-size:13px;font-weight:500;letter-spacing:0;color:var(--fg-3)}
 .extra div b{display:block;font-weight:650;margin-bottom:4px}
 .extra div p{color:var(--fg-2);font-size:15px}
+.svc-solo{margin-top:24px;display:grid;grid-template-columns:80px minmax(0,1fr) auto;gap:22px;align-items:center;padding:20px 28px 20px 20px;border-radius:var(--r-lg);background:#FBF3EA;border:1px solid #EADBC9;color:#243B60;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease;color-scheme:light}
+.svc-solo:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.svc-solo img{width:80px;height:80px;border-radius:16px;object-fit:cover}
+.svc-solo small{display:block;font-size:13px;font-weight:700;color:#C8553A}
+.svc-solo b{display:block;font-size:clamp(18px,1.8vw,22px);font-weight:800;letter-spacing:-.03em;margin-top:2px}
+.svc-solo span{display:block;font-size:15px;color:#4E5D7C;margin-top:4px}
+.svc-solo em{display:inline-flex;align-items:center;gap:8px;font-style:normal;font-weight:700;white-space:nowrap;padding:12px 18px;border-radius:12px;background:#DF6B4F;color:#fff}
+.svc-solo em svg{width:18px;height:18px}
+@media (max-width:720px){.svc-solo{grid-template-columns:64px minmax(0,1fr);padding:18px}.svc-solo img{width:64px;height:64px}.svc-solo em{grid-column:1/-1;justify-content:center}}
+.svc.picked{outline:3px solid var(--orange);outline-offset:4px}
 @media (max-width:900px){.svc-grid{grid-template-columns:1fr}.svc{padding:28px}.extra{grid-template-columns:1fr;padding:24px 28px}}
 
 /* 진행 */
@@ -1630,6 +1640,7 @@ main{counter-reset:sec}
     </a>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#service">서비스</a>
+      <a href="personal.html">개인 여행</a>
       <a href="#process">진행 과정</a>
       <a href="#works">실적</a>
       <a href="#calc">요금 · 견적</a>
@@ -1687,7 +1698,7 @@ main{counter-reset:sec}
       <div class="sec-head">
         <span class="kicker">서비스</span>
         <h2 class="h-sec" id="service-title">누구의 준비를 대신하나요?</h2>
-        <p class="lead">여행사도, 여행을 떠나는 단체도 준비는 맡기세요.</p>
+        <p class="lead">여행사도, 단체도, 개인 여행도 준비는 맡기세요.</p>
       </div>
       <div class="svc-grid">
         <article class="svc">
@@ -1715,6 +1726,11 @@ main{counter-reset:sec}
           </ul></details>
         </article>
       </div>
+      <a class="svc-solo" href="personal.html">
+        <img src="assets/trip/singapore.jpg" width="96" height="96" alt="" loading="lazy">
+        <div><small>NEW · 개인 · 가족 · 친구</small><b>개인 여행도, 필요한 건 다 도와 드려요</b><span>항공·호텔 예약, 일정·교통 상담, 공항 샌딩과 준비물까지 트립팩이 함께 준비합니다.</span></div>
+        <em>개인 여행 서비스<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></em>
+      </a>
       <div class="extra">
         <h3>기타 서비스<small>일정·인원별 별도 견적</small></h3>
         <div><b>리무진 차량 연결</b><p>제휴 업체의 기사 포함 차량으로 공항과 행사장 사이 VIP·임원 이동을 연결해 드립니다. 요금은 제휴 업체 견적 기준입니다.</p></div>
@@ -2417,6 +2433,15 @@ renderControls(); calc();
   btn.addEventListener("click", () => { rest.forEach(d => d.classList.remove("faq-hide")); btn.hidden = true; });
 })();
 
+// 서비스 선택 페이지(/go)에서 들어오면 고객 유형을 미리 골라 두고 해당 카드를 표시합니다. 예: /?for=agency, /?for=group
+(() => {
+  const f = new URLSearchParams(location.search).get("for");
+  const map = { agency: ["ctype-agency", 0], group: ["ctype-group", 1] };
+  if (!map[f]) return;
+  const el = $(map[f][0]); if (!el.checked){ el.checked = true; el.dispatchEvent(new Event("change")); }
+  const card = document.querySelectorAll("#service .svc")[map[f][1]];
+  if (card){ card.classList.add("picked"); const d = card.querySelector("details"); if (d) d.open = true; }
+})();
 </script>
 </body>
 </html>

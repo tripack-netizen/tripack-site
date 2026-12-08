@@ -10,11 +10,17 @@
 <meta property="og:site_name" content="TRIPACK">
 <meta property="og:title" content="여행 준비는 트립팩 | 개인 여행, 전부 도와 드려요">
 <meta property="og:description" content="패키지는 싫고, 여행은 내 취향대로. 항공권, 입장권, 인솔자·가이드, 나만의 여행상품, 공항 샌딩·미팅, 각종 예약까지 트립팩이 함께 준비합니다.">
-<meta property="og:image" content="https://tripack.co.kr/assets/og.jpg">
+<meta property="og:image" content="https://tripack.co.kr/assets/og-personal.jpg">
 <meta property="og:url" content="https://tripack.co.kr/personal">
 <link rel="canonical" href="https://tripack.co.kr/personal">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='8' width='56' height='48' rx='12' fill='%230B1736'/%3E%3Cpath d='M21 22h22v6h-8v18h-6V28h-8z' fill='%23FF6B2C'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
+<script>
+/* 방문 통계: 네이버 애널리틱스. ID를 넣으면 작동합니다 (analytics.naver.com) */
+(function(){ var id = ""; if (!id) return; window.wcs_add = window.wcs_add || {}; wcs_add["wa"] = id;
+  var s = document.createElement("script"); s.src = "https://wcs.naver.net/wcslog.js"; s.async = true;
+  s.onload = function(){ if (window.wcs) { if (window.wcs.inflow) wcs.inflow("tripack.co.kr"); wcs_do(); } }; document.head.appendChild(s); })();
+</script>
 <style>
 /*
 Copyright (c) 2021 Kil Hyung-jin, with Reserved Font Name Pretendard.
@@ -1898,6 +1904,7 @@ dialog.inq::backdrop{background:rgba(11,23,54,.55);backdrop-filter:blur(2px)}
           <div class="field"><label for="p-people">인원</label><input type="number" id="p-people" class="num" min="1" max="300" inputmode="numeric" placeholder="예: 2"></div>
           <div class="field"><label for="p-name">성함 <span class="req">*</span></label><input type="text" id="p-name" autocomplete="name" placeholder="예: 홍길동" required></div>
           <div class="field"><label for="p-tel">연락처 <span class="req">*</span></label><input type="tel" id="p-tel" autocomplete="tel" inputmode="tel" placeholder="예: 010-1234-5678" required></div>
+          <div class="field full"><label for="p-email">이메일 <small style="font-weight:500;color:var(--fg-3)">선택 · 남기시면 접수 확인 메일을 보내 드려요</small></label><input type="email" id="p-email" autocomplete="email" inputmode="email" placeholder="예: name@example.com"></div>
           <div class="field full"><label for="p-msg">요청사항</label><textarea id="p-msg" rows="3" placeholder="예: 부모님과 함께, 직항 선호, 1인 예산 150만 원"></textarea></div>
           <div class="hp" aria-hidden="true"><label for="p-hp">비워 두세요</label><input type="text" id="p-hp" tabindex="-1" autocomplete="off"></div>
           <label class="consent full" for="p-agree"><input type="checkbox" id="p-agree" required><span>여행 상담을 위해 성함, 연락처(필수)와 입력한 여행 정보를 수집하며 상담 종료 후 1년간 보관합니다. 개인 신청은 사이트의 의뢰 현황에 표시하지 않습니다. 동의하지 않으면 신청할 수 없습니다. <a href="privacy.html" target="_blank" rel="noopener">개인정보 처리방침 보기</a> <span class="req">*</span></span></label>
@@ -1905,7 +1912,7 @@ dialog.inq::backdrop{background:rgba(11,23,54,.55);backdrop-filter:blur(2px)}
         </form>
         <div class="done" id="pDone" hidden>
           <h3>상담 신청이 접수되었습니다</h3>
-          <p>확인 후 남겨 주신 연락처로 연락드리겠습니다. 급하시면 카카오톡으로 말씀해 주세요.</p>
+          <p id="pDoneText">확인 후 남겨 주신 연락처로 연락드리겠습니다. 급하시면 카카오톡으로 말씀해 주세요.</p>
           <pre id="pCopy"></pre>
         </div>
       </div>
@@ -1927,7 +1934,7 @@ dialog.inq::backdrop{background:rgba(11,23,54,.55);backdrop-filter:blur(2px)}
   <div class="inq-head"><div><small id="inq-kicker"></small><h2 id="inq-title"></h2><p id="inq-desc"></p></div><button type="button" class="inq-x" id="inq-x" aria-label="닫기">×</button></div>
   <div class="inq-body">
     <form class="form" id="inq-form" novalidate></form>
-    <div class="inq-done" id="inq-done" hidden><h3>문의가 접수되었습니다</h3><p>확인 후 남겨 주신 연락처로 연락드리겠습니다.</p><pre id="inq-copy"></pre><div class="form-actions"><button type="button" class="btn btn-line" id="inq-close2">닫기</button></div></div>
+    <div class="inq-done" id="inq-done" hidden><h3>문의가 접수되었습니다</h3><p id="inq-done-text">확인 후 남겨 주신 연락처로 연락드리겠습니다.</p><pre id="inq-copy"></pre><div class="form-actions"><button type="button" class="btn btn-line" id="inq-close2">닫기</button></div></div>
   </div>
 </dialog>
 <script>
@@ -1961,13 +1968,14 @@ function typeSeg(key){
 function openInq(key, keep){
   const f = INQ_FORMS[key]; if (!f) return;
   const saved = {};
-  if (keep) ["name", "tel", "msg", "org", "dest", "people"].forEach(k => { const el = q("iq-" + k); if (el && el.value) saved[k] = el.value; });
+  if (keep) ["name", "tel", "email", "msg", "org", "dest", "people"].forEach(k => { const el = q("iq-" + k); if (el && el.value) saved[k] = el.value; });
   cur = key;
   q("inq-kicker").textContent = f[0]; q("inq-title").textContent = f[1]; q("inq-desc").textContent = f[2];
   const personal = key.startsWith("p-");
   form.innerHTML = typeSeg(key) + f[3].map(k => field(k, f[4])).join("") + `<div class="sep"></div>
     <div class="field"><label for="iq-name">${personal ? "성함" : "담당자 성함"} <span class="req">*</span></label><input type="text" id="iq-name" autocomplete="name" placeholder="예: 홍길동"></div>
     <div class="field"><label for="iq-tel">연락처 <span class="req">*</span></label><input type="tel" id="iq-tel" autocomplete="tel" inputmode="tel" placeholder="예: 010-1234-5678"></div>
+    <div class="field full"><label for="iq-email">이메일 <small style="font-weight:500;color:var(--fg-3)">선택 · 남기시면 접수 확인 메일을 보내 드려요</small></label><input type="email" id="iq-email" autocomplete="email" inputmode="email" placeholder="예: name@example.com"></div>
     <div class="field full"><label for="iq-msg">요청사항</label><textarea id="iq-msg" rows="3" placeholder="${escH(f[5] || "")}"></textarea></div>
     <div class="hp" aria-hidden="true"><label for="iq-hp">비워 두세요</label><input type="text" id="iq-hp" tabindex="-1" autocomplete="off"></div>
     <label class="consent full" for="iq-agree"><input type="checkbox" id="iq-agree"><span>문의 상담을 위해 ${personal ? "성함" : "회사·단체명, 담당자 성함"}, 연락처(필수)와 입력한 내용을 수집하며 상담 종료 후 1년간 보관합니다. 문의 내용은 사이트에 공개하지 않습니다. 동의하지 않으면 문의할 수 없습니다. <a href="privacy.html" target="_blank" rel="noopener">개인정보 처리방침 보기</a> <span class="req">*</span></span></label>
@@ -1997,12 +2005,13 @@ form.addEventListener("submit", async e => {
   if (f[3].includes("org") && !org) return err("회사·단체명을 적어 주세요.", q("iq-org"));
   if (!name) return err("성함을 적어 주세요.", q("iq-name"));
   if (!tel) return err("연락처를 적어 주세요.", q("iq-tel"));
+  const em = q("iq-email").value.trim(); if (em && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) return err("이메일 주소를 확인해 주세요.", q("iq-email"));
   if (!q("iq-agree").checked) return err("개인정보 수집에 동의해 주세요.");
   const lines = ["[" + f[1] + "]", "의뢰 유형: " + f[1].replace(/ 문의$/, "")];
   f[3].forEach(k => { const v = val(k); if (v) lines.push(INQ_F[k][1] + ": " + v); });
   const from = new URLSearchParams(location.search).get("from"); if (from) lines.push("유입: " + from);
   const msg = q("iq-msg").value.trim();
-  const payload = { org: org || (personal ? "개인 · " + name : name), name, tel, email: "",
+  const payload = { org: org || (personal ? "개인 · " + name : name), name, tel, email: q("iq-email").value.trim(),
     ctype: personal ? "개인" : "회사·학교·단체", kind: f[1].replace(/ 문의$/, ""), packing: "", people: Number(val("people")) || "",
     depart: val("depart") || val("outdate") || val("useday"), dest: val("dest"), place: val("addr"), total: "문의",
     msg, summary: lines.join("\n"), show: false, hp: q("iq-hp").value };
@@ -2015,6 +2024,7 @@ form.addEventListener("submit", async e => {
   q("iq-submit").disabled = false;
   if (!ok) return err("전송에 실패했습니다. 카카오톡이나 전화(02-387-8445)로 연락해 주세요.");
   q("inq-copy").textContent = [...lines, (org ? "담당자: " : "성함: ") + name, "연락처: " + tel, msg ? "요청사항: " + msg : ""].filter(Boolean).join("\n");
+  q("inq-done-text").textContent = "확인 후 남겨 주신 연락처로 연락드리겠습니다." + (em ? " 접수 확인 메일도 " + em + " 으로 보내 드렸어요." : "");
   form.hidden = true; q("inq-done").hidden = false; dlg.scrollTop = 0;
 });
 }
@@ -2037,11 +2047,12 @@ $("pForm").addEventListener("submit", async e => {
   const name = $("p-name").value.trim(), tel = $("p-tel").value.trim();
   if (!need.length) { st.textContent = "의뢰 유형을 하나 이상 골라 주세요."; st.classList.add("err"); return; }
   if (!name || !tel) { st.textContent = "성함과 연락처를 적어 주세요."; st.classList.add("err"); (name ? $("p-tel") : $("p-name")).focus(); return; }
+  const em = $("p-email").value.trim(); if (em && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) { st.textContent = "이메일 주소를 확인해 주세요."; st.classList.add("err"); $("p-email").focus(); return; }
   if (!$("p-agree").checked) { st.textContent = "개인정보 수집에 동의해 주세요."; st.classList.add("err"); return; }
   const from = new URLSearchParams(location.search).get("from") || "";
   const people = Number($("p-people").value) || 1;
   const lines = ["[개인 여행 상담]", "여행지: " + (dest || "미정"), "의뢰 유형: " + need.join(", "), "인원: " + people + "명", from ? "유입: " + from : ""].filter(Boolean);
-  const payload = { org: "개인 · " + name, name, tel, email: "", ctype: "개인", kind: need.join(", "), packing: "", people,
+  const payload = { org: "개인 · " + name, name, tel, email: $("p-email").value.trim(), ctype: "개인", kind: need.join(", "), packing: "", people,
     depart: $("p-date").value, dest, place: "", total: "상담 후 확정",
     msg: $("p-msg").value.trim(), summary: lines.join("\n"), show: false, hp: $("p-hp").value };
   $("p-submit").disabled = true; st.textContent = "보내는 중...";
@@ -2053,6 +2064,7 @@ $("pForm").addEventListener("submit", async e => {
   $("p-submit").disabled = false;
   if (!ok) { st.textContent = "전송에 실패했습니다. 카카오톡이나 전화(02-387-8445)로 연락해 주세요."; st.classList.add("err"); return; }
   $("pCopy").textContent = ["성함: " + name, "연락처: " + tel, payload.depart ? "출발 예정일: " + payload.depart : "", ...lines.slice(1), payload.msg ? "하고 싶은 여행: " + payload.msg : ""].filter(Boolean).join("\n");
+  if (payload.email) $("pDoneText").textContent += " 접수 확인 메일도 " + payload.email + " 으로 보내 드렸어요.";
   $("pForm").hidden = true; $("pDone").hidden = false; st.textContent = "";
   $("pDone").scrollIntoView({ behavior: "smooth", block: "center" });
 });

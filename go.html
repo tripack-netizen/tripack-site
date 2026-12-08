@@ -15,6 +15,12 @@
 <link rel="canonical" href="https://tripack.co.kr/go">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='8' width='56' height='48' rx='12' fill='%230B1736'/%3E%3Cpath d='M21 22h22v6h-8v18h-6V28h-8z' fill='%23FF6B2C'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
+<script>
+/* 방문 통계: 네이버 애널리틱스. ID를 넣으면 작동합니다 (analytics.naver.com) */
+(function(){ var id = ""; if (!id) return; window.wcs_add = window.wcs_add || {}; wcs_add["wa"] = id;
+  var s = document.createElement("script"); s.src = "https://wcs.naver.net/wcslog.js"; s.async = true;
+  s.onload = function(){ if (window.wcs) { if (window.wcs.inflow) wcs.inflow("tripack.co.kr"); wcs_do(); } }; document.head.appendChild(s); })();
+</script>
 <style>
 /*
 Copyright (c) 2021 Kil Hyung-jin, with Reserved Font Name Pretendard.
@@ -1153,6 +1159,8 @@ section{padding-block:128px}
 .svc-trip h3{font-size:20px;letter-spacing:-.03em;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
 .svc-trip h3 small{font-size:13px;font-weight:600;color:var(--fg-3);letter-spacing:0}
 .svc-trip p{font-size:15px;color:var(--fg-2)}
+.svc-trip .trip-fee{font-size:14px;color:var(--fg-2)}
+.svc-trip .trip-fee b{color:var(--accent-ink)}
 .trip-asks{display:flex;flex-wrap:wrap;gap:10px}
 .trip-asks .ask-btn{min-height:44px;padding:0 18px;font-size:15px}
 @media (max-width:720px){.svc-trip{padding:22px}}

@@ -1682,6 +1682,12 @@ main{counter-reset:sec}
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "인원이 적어도 맡길 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 1명부터 맡길 수 있습니다. 단순 포장은 1인 1,000원이며, 30명 미만은 최소 작업비 30,000원이 적용됩니다."}}, {"@type": "Question", "name": "주말이나 공휴일 출발도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 공항 샌딩은 1년 365일 가능합니다. 출장이나 연휴로 준비할 시간이 없으시면 물품을 미리 보내 두세요. 보관했다가 출발일에 맞춰 공항에서 전달하거나, 택배 배송 일정에 맞춰 미리 발송해 드립니다."}}, {"@type": "Question", "name": "언제까지 맡겨야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "출발 5일 전(D-5)까지 접수하시면 일반 작업으로 진행합니다. 그 이후 접수는 급행 작업으로 진행하며 총액의 150%로 계산됩니다."}}, {"@type": "Question", "name": "계산기 금액이 최종 금액인가요?", "acceptedAnswer": {"@type": "Answer", "text": "예상 금액입니다. ~ 표시 항목은 최소금액으로 계산되고, 물품 제작비는 포함되지 않습니다. 최종 견적은 작업 내용을 확인한 뒤 확정해 드립니다."}}, {"@type": "Question", "name": "공항에서 직접 받아볼 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 공항 샌딩(50,000원부터, 샌딩백 포함)을 선택하시면 출국일에 맞춰 공항에서 포장한 물품을 직접 전달합니다. 선택하지 않으시면 포장한 물품은 택배로 보내 드리며, 택배비는 별도입니다."}}, {"@type": "Question", "name": "목적지에 맞는 준비물도 골라 주나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 국가별로 필요한 준비물을 구성해 키트로 만들어 드립니다. 원하는 물품이 있으면 요청사항에 적어 주세요."}}, {"@type": "Question", "name": "결제는 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "현금과 카드 모두 가능하며 금액은 같습니다. 안내해 드리는 금액은 모두 VAT 포함입니다."}}, {"@type": "Question", "name": "취소하면 비용이 얼마나 드나요?", "acceptedAnswer": {"@type": "Answer", "text": "출발 5일 전까지 취소하시면 견적 금액의 50%, 그 이후에는 100%가 청구됩니다."}}, {"@type": "Question", "name": "물품은 어떻게 보내면 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "택배, 퀵, 용달 등 편한 방법으로 보내 주시면 됩니다. 직접 픽업이나 원하는 장소로 드랍도 가능하며, 이 경우 실비가 별도로 발생합니다."}}, {"@type": "Question", "name": "파손이나 분실이 생기면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "택배 배송 중 생긴 파손·분실은 택배사를 통해 처리됩니다. TRIPACK 보관 서비스를 이용하시는 동안 보관 중인 물품은 TRIPACK이 책임집니다."}}]}
 </script>
+<script>
+/* 방문 통계: 네이버 애널리틱스. ID를 넣으면 작동합니다 (analytics.naver.com) */
+(function(){ var id = ""; if (!id) return; window.wcs_add = window.wcs_add || {}; wcs_add["wa"] = id;
+  var s = document.createElement("script"); s.src = "https://wcs.naver.net/wcslog.js"; s.async = true;
+  s.onload = function(){ if (window.wcs) { if (window.wcs.inflow) wcs.inflow("tripack.co.kr"); wcs_do(); } }; document.head.appendChild(s); })();
+</script>
 </head>
 <body>
 
@@ -1979,7 +1985,7 @@ main{counter-reset:sec}
           <div class="field"><label for="q-tel">연락처 <span class="req">*</span></label><input type="tel" id="q-tel" name="연락처" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000" required></div>
           <div class="field full"><span class="label">계산한 견적</span><div class="summary-box num" id="q-summary"></div></div>
           <details class="more"><summary><span>더 입력하기<small>선택 항목</small></span></summary><div class="more-grid">
-          <div class="field"><label for="q-email">이메일</label><input type="email" id="q-email" name="이메일" autocomplete="email" placeholder="name@company.com"></div>
+          <div class="field"><label for="q-email">이메일 <small style="font-weight:500;color:var(--fg-3)">남기시면 접수 확인 메일을 보내 드려요</small></label><input type="email" id="q-email" name="이메일" autocomplete="email" placeholder="name@company.com"></div>
           <div class="field"><label for="q-kind">행사 종류</label>
             <select id="q-kind" name="행사 종류"><option>인센티브 투어</option><option>MICE · 컨퍼런스</option><option>단체 패키지</option><option>회사 워크숍 · 포상여행</option><option>수학여행 · 학교 연수</option><option>기타</option></select></div>
           <div class="field"><label for="q-date">출발 예정일</label><input type="date" id="q-date" name="출발 예정일"></div>
@@ -2502,7 +2508,7 @@ renderControls(); calc();
   <div class="inq-head"><div><small id="inq-kicker"></small><h2 id="inq-title"></h2><p id="inq-desc"></p></div><button type="button" class="inq-x" id="inq-x" aria-label="닫기">×</button></div>
   <div class="inq-body">
     <form class="form" id="inq-form" novalidate></form>
-    <div class="inq-done" id="inq-done" hidden><h3>문의가 접수되었습니다</h3><p>확인 후 남겨 주신 연락처로 연락드리겠습니다.</p><pre id="inq-copy"></pre><div class="form-actions"><button type="button" class="btn btn-line" id="inq-close2">닫기</button></div></div>
+    <div class="inq-done" id="inq-done" hidden><h3>문의가 접수되었습니다</h3><p id="inq-done-text">확인 후 남겨 주신 연락처로 연락드리겠습니다.</p><pre id="inq-copy"></pre><div class="form-actions"><button type="button" class="btn btn-line" id="inq-close2">닫기</button></div></div>
   </div>
 </dialog>
 <script>
@@ -2536,13 +2542,14 @@ function typeSeg(key){
 function openInq(key, keep){
   const f = INQ_FORMS[key]; if (!f) return;
   const saved = {};
-  if (keep) ["name", "tel", "msg", "org", "dest", "people"].forEach(k => { const el = q("iq-" + k); if (el && el.value) saved[k] = el.value; });
+  if (keep) ["name", "tel", "email", "msg", "org", "dest", "people"].forEach(k => { const el = q("iq-" + k); if (el && el.value) saved[k] = el.value; });
   cur = key;
   q("inq-kicker").textContent = f[0]; q("inq-title").textContent = f[1]; q("inq-desc").textContent = f[2];
   const personal = key.startsWith("p-");
   form.innerHTML = typeSeg(key) + f[3].map(k => field(k, f[4])).join("") + `<div class="sep"></div>
     <div class="field"><label for="iq-name">${personal ? "성함" : "담당자 성함"} <span class="req">*</span></label><input type="text" id="iq-name" autocomplete="name" placeholder="예: 홍길동"></div>
     <div class="field"><label for="iq-tel">연락처 <span class="req">*</span></label><input type="tel" id="iq-tel" autocomplete="tel" inputmode="tel" placeholder="예: 010-1234-5678"></div>
+    <div class="field full"><label for="iq-email">이메일 <small style="font-weight:500;color:var(--fg-3)">선택 · 남기시면 접수 확인 메일을 보내 드려요</small></label><input type="email" id="iq-email" autocomplete="email" inputmode="email" placeholder="예: name@example.com"></div>
     <div class="field full"><label for="iq-msg">요청사항</label><textarea id="iq-msg" rows="3" placeholder="${escH(f[5] || "")}"></textarea></div>
     <div class="hp" aria-hidden="true"><label for="iq-hp">비워 두세요</label><input type="text" id="iq-hp" tabindex="-1" autocomplete="off"></div>
     <label class="consent full" for="iq-agree"><input type="checkbox" id="iq-agree"><span>문의 상담을 위해 ${personal ? "성함" : "회사·단체명, 담당자 성함"}, 연락처(필수)와 입력한 내용을 수집하며 상담 종료 후 1년간 보관합니다. 문의 내용은 사이트에 공개하지 않습니다. 동의하지 않으면 문의할 수 없습니다. <a href="privacy.html" target="_blank" rel="noopener">개인정보 처리방침 보기</a> <span class="req">*</span></span></label>
@@ -2572,12 +2579,13 @@ form.addEventListener("submit", async e => {
   if (f[3].includes("org") && !org) return err("회사·단체명을 적어 주세요.", q("iq-org"));
   if (!name) return err("성함을 적어 주세요.", q("iq-name"));
   if (!tel) return err("연락처를 적어 주세요.", q("iq-tel"));
+  const em = q("iq-email").value.trim(); if (em && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) return err("이메일 주소를 확인해 주세요.", q("iq-email"));
   if (!q("iq-agree").checked) return err("개인정보 수집에 동의해 주세요.");
   const lines = ["[" + f[1] + "]", "의뢰 유형: " + f[1].replace(/ 문의$/, "")];
   f[3].forEach(k => { const v = val(k); if (v) lines.push(INQ_F[k][1] + ": " + v); });
   const from = new URLSearchParams(location.search).get("from"); if (from) lines.push("유입: " + from);
   const msg = q("iq-msg").value.trim();
-  const payload = { org: org || (personal ? "개인 · " + name : name), name, tel, email: "",
+  const payload = { org: org || (personal ? "개인 · " + name : name), name, tel, email: q("iq-email").value.trim(),
     ctype: personal ? "개인" : "회사·학교·단체", kind: f[1].replace(/ 문의$/, ""), packing: "", people: Number(val("people")) || "",
     depart: val("depart") || val("outdate") || val("useday"), dest: val("dest"), place: val("addr"), total: "문의",
     msg, summary: lines.join("\n"), show: false, hp: q("iq-hp").value };
@@ -2590,6 +2598,7 @@ form.addEventListener("submit", async e => {
   q("iq-submit").disabled = false;
   if (!ok) return err("전송에 실패했습니다. 카카오톡이나 전화(02-387-8445)로 연락해 주세요.");
   q("inq-copy").textContent = [...lines, (org ? "담당자: " : "성함: ") + name, "연락처: " + tel, msg ? "요청사항: " + msg : ""].filter(Boolean).join("\n");
+  q("inq-done-text").textContent = "확인 후 남겨 주신 연락처로 연락드리겠습니다." + (em ? " 접수 확인 메일도 " + em + " 으로 보내 드렸어요." : "");
   form.hidden = true; q("inq-done").hidden = false; dlg.scrollTop = 0;
 });
 }

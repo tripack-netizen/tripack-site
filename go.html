@@ -1140,15 +1140,22 @@ section{padding-block:128px}
 .extra h3 small{display:block;margin-top:4px;font-size:13px;font-weight:500;letter-spacing:0;color:var(--fg-3)}
 .extra div b{display:block;font-weight:650;margin-bottom:4px}
 .extra div p{color:var(--fg-2);font-size:15px}
-.svc-solo{margin-top:24px;display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:20px;align-items:center;padding:24px 32px;border-radius:var(--r-lg);background:linear-gradient(120deg,#FFD54F,#F7B500);color:#0B1736;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
+.svc-solo{margin-top:24px;display:grid;grid-template-columns:80px minmax(0,1fr) auto;gap:22px;align-items:center;padding:20px 28px 20px 20px;border-radius:var(--r-lg);background:#FBF3EA;border:1px solid #EADBC9;color:#243B60;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease;color-scheme:light}
 .svc-solo:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
-.svc-solo svg{width:64px;height:64px}
-.svc-solo small{display:block;font-size:13px;font-weight:700;color:#7A3A00}
+.svc-solo img{width:80px;height:80px;border-radius:16px;object-fit:cover}
+.svc-solo small{display:block;font-size:13px;font-weight:700;color:#C8553A}
 .svc-solo b{display:block;font-size:clamp(18px,1.8vw,22px);font-weight:800;letter-spacing:-.03em;margin-top:2px}
-.svc-solo span{display:block;font-size:15px;color:#2C3657;margin-top:4px}
-.svc-solo em{display:inline-flex;align-items:center;gap:8px;font-style:normal;font-weight:700;white-space:nowrap;padding:12px 18px;border-radius:12px;background:#0B1736;color:#fff}
+.svc-solo span{display:block;font-size:15px;color:#4E5D7C;margin-top:4px}
+.svc-solo em{display:inline-flex;align-items:center;gap:8px;font-style:normal;font-weight:700;white-space:nowrap;padding:12px 18px;border-radius:12px;background:#DF6B4F;color:#fff}
 .svc-solo em svg{width:18px;height:18px}
-@media (max-width:720px){.svc-solo{grid-template-columns:52px minmax(0,1fr);padding:22px}.svc-solo svg{width:52px;height:52px}.svc-solo em{grid-column:1/-1;justify-content:center}}
+@media (max-width:720px){.svc-solo{grid-template-columns:64px minmax(0,1fr);padding:18px}.svc-solo img{width:64px;height:64px}.svc-solo em{grid-column:1/-1;justify-content:center}}
+.svc-trip{display:grid;gap:12px;padding:22px 24px;border-radius:16px;background:var(--bg);border:1px solid var(--line)}
+.svc-trip h4{font-size:17px;font-weight:800;letter-spacing:-.02em;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.svc-trip h4 small{font-size:13px;font-weight:600;color:var(--accent-ink)}
+.svc-trip ul{display:grid;gap:0}
+.svc .svc-trip li{display:grid;grid-template-columns:1fr;gap:2px;padding:12px 0;border-top:1px solid var(--line)}
+.svc .svc-trip li b{font-size:15px}
+.svc .svc-trip li span{grid-column:1;font-size:14px}
 .svc.picked{outline:3px solid var(--orange);outline-offset:4px}
 @media (max-width:900px){.svc-grid{grid-template-columns:1fr}.svc{padding:28px}.extra{grid-template-columns:1fr;padding:24px 28px}}
 
@@ -1666,7 +1673,7 @@ body{background:var(--bg)}
   </section>
   <nav class="go-list" aria-label="서비스 선택">
     <a class="pick" href="./?for=agency#service" data-go="agency"><svg class="ill" viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="20" fill="#FFD54F"/><path d="M16 42l40-16-6 20-12-4-6 10-2-10z" fill="none" stroke="#0B1736" stroke-width="2.2" stroke-linejoin="round"/><path d="M38 42l18-16" stroke="#E2551A" stroke-width="2.2" stroke-linecap="round"/></svg><div><small>B2B</small><b>여행사</b><span>인센티브·MICE 샌딩 물품 포장, 365일 공항 샌딩</span></div><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
-    <a class="pick" href="./?for=group#service" data-go="group"><svg class="ill" viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="20" fill="#FFD54F"/><path d="M20 52V26l16-8 16 8v26M30 52V40h12v12M27 31h4M41 31h4" fill="none" stroke="#0B1736" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M16 52h40" stroke="#E2551A" stroke-width="2.2" stroke-linecap="round"/></svg><div><small>회사 · 학교 · 단체</small><b>단체여행 준비</b><span>워크숍·포상여행·수학여행 준비물을 인원별로</span></div><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+    <a class="pick" href="./?for=group#service" data-go="group"><svg class="ill" viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="20" fill="#FFD54F"/><path d="M20 52V26l16-8 16 8v26M30 52V40h12v12M27 31h4M41 31h4" fill="none" stroke="#0B1736" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M16 52h40" stroke="#E2551A" stroke-width="2.2" stroke-linecap="round"/></svg><div><small>회사 · 학교 · 단체</small><b>단체여행 준비</b><span>준비물 포장부터 여행 기획·예약·인솔까지</span></div><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
     <a class="pick is-new" href="personal.html" data-go="personal"><img class="ill" src="assets/trip/singapore.jpg" width="72" height="72" alt=""><div><small>개인 · 가족 · 친구</small><b>내 여행 준비<i class="new">NEW</i></b><span>항공·호텔 예약, 일정, 공항 샌딩까지 여행에 필요한 건 다 도와 드려요</span></div><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
   </nav>
   <div class="go-promo" data-promo><p><b>30%</b>여행사·단체 첫 의뢰 할인 · 2026년 12월 31일까지</p></div>

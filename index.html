@@ -1141,6 +1141,69 @@ section{padding-block:128px}
 .extra h3 small{display:block;margin-top:4px;font-size:13px;font-weight:500;letter-spacing:0;color:var(--fg-3)}
 .extra div b{display:block;font-weight:650;margin-bottom:4px}
 .extra div p{color:var(--fg-2);font-size:15px}
+.svc-solo{margin-top:24px;display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:22px;align-items:center;padding:24px 28px;border-radius:var(--r-lg);background:var(--bg-soft);color:var(--fg);text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
+.svc-solo:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.svc-solo > svg{width:64px;height:64px}
+.svc-solo small{display:block;font-size:13px;font-weight:700;color:var(--accent-ink)}
+.svc-solo b{display:block;font-size:clamp(18px,1.8vw,22px);font-weight:800;letter-spacing:-.03em;margin-top:2px}
+.svc-solo span{display:block;font-size:15px;color:var(--fg-2);margin-top:4px}
+.svc-solo em{display:inline-flex;align-items:center;gap:8px;font-style:normal;font-weight:700;white-space:nowrap;padding:14px 20px;border-radius:14px;background:var(--orange);color:#0B1736}
+.svc-solo em svg{width:18px;height:18px}
+@media (max-width:720px){.svc-solo{grid-template-columns:52px minmax(0,1fr);padding:20px}.svc-solo > svg{width:52px;height:52px}.svc-solo em{grid-column:1/-1;justify-content:center}}
+.svc-trip{margin-top:24px;display:grid;gap:14px;padding:28px 32px;border-radius:var(--r-lg);border:1px solid var(--line)}
+.svc-trip h3{font-size:20px;letter-spacing:-.03em;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.svc-trip h3 small{font-size:13px;font-weight:600;color:var(--fg-3);letter-spacing:0}
+.svc-trip p{font-size:15px;color:var(--fg-2)}
+.svc-trip .trip-fee{font-size:14px;color:var(--fg-2)}
+.svc-trip .trip-fee b{color:var(--accent-ink)}
+.trip-asks{display:flex;flex-wrap:wrap;gap:10px}
+.trip-asks .ask-btn{min-height:44px;padding:0 18px;font-size:15px}
+@media (max-width:720px){.svc-trip{padding:22px}}
+.svc-solo{margin-top:24px;display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:22px;align-items:center;padding:24px 28px;border-radius:var(--r-lg);background:var(--bg-soft);color:var(--fg);text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
+.svc-solo:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.svc-solo > svg{width:64px;height:64px}
+.svc-solo small{display:block;font-size:13px;font-weight:700;color:var(--accent-ink)}
+.svc-solo b{display:block;font-size:clamp(18px,1.8vw,22px);font-weight:800;letter-spacing:-.03em;margin-top:2px}
+.svc-solo span{display:block;font-size:15px;color:var(--fg-2);margin-top:4px}
+.svc-solo em{display:inline-flex;align-items:center;gap:8px;font-style:normal;font-weight:700;white-space:nowrap;padding:14px 20px;border-radius:14px;background:var(--orange);color:#0B1736}
+.svc-solo em svg{width:18px;height:18px}
+@media (max-width:720px){.svc-solo{grid-template-columns:52px minmax(0,1fr);padding:20px}.svc-solo > svg{width:52px;height:52px}.svc-solo em{grid-column:1/-1;justify-content:center}}
+.svc-trip{margin-top:24px;display:grid;gap:18px;padding:28px 32px;border-radius:var(--r-lg);border:1px solid var(--line)}
+.svc-trip h3{font-size:20px;letter-spacing:-.03em;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.svc-trip h3 small{font-size:13px;font-weight:600;color:var(--fg-3);letter-spacing:0}
+.svc-trip ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.svc-trip li{display:grid;gap:6px;align-content:start;padding-top:14px;border-top:2px solid var(--ink)}
+.svc-trip li b{font-size:16px;font-weight:700;letter-spacing:-.02em}
+.svc-trip li span{font-size:14px;line-height:1.6;color:var(--fg-2)}
+.svc-trip li .ask-btn{justify-self:start;margin-top:6px}
+.ask-btn{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid currentColor;background:transparent;color:var(--accent-ink);font:700 14px/1 var(--font);cursor:pointer}
+.ask-btn:hover{background:var(--accent-ink);color:#fff;border-color:var(--accent-ink)}
+.ask-btn svg{width:14px;height:14px}
+dialog.inq{width:min(640px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0;border:0;border-radius:22px;background:var(--bg);color:var(--fg);box-shadow:0 40px 80px -20px rgba(0,0,0,.45);overflow:auto}
+dialog.inq::backdrop{background:rgba(11,23,54,.55);backdrop-filter:blur(2px)}
+.inq-head{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:22px 24px 16px;background:var(--bg);border-bottom:1px solid var(--line)}
+.inq-head small{display:block;font-size:13px;font-weight:700;color:var(--accent-ink);margin-bottom:4px}
+.inq-head h2{font-size:22px;letter-spacing:-.03em;line-height:1.3}
+.inq-head p{margin-top:6px;font-size:14px;color:var(--fg-2)}
+.inq-x{flex:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font-size:22px;line-height:1;cursor:pointer}
+.inq-body{padding:20px 24px 26px}
+.inq .form{gap:16px 14px}
+.inq .field input,.inq .field select,.inq .field textarea{width:100%}
+.inq .chips{display:flex;flex-wrap:wrap;gap:8px}
+.inq .chips label{position:relative}
+.inq .chips input{position:absolute;opacity:0;inset:0}
+.inq .chips span{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line-strong);background:var(--bg);font-size:14px;font-weight:600;cursor:pointer}
+.inq .chips input:checked + span{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.inq .chips input:focus-visible + span{outline:2px solid var(--accent);outline-offset:2px}
+.inq .sep{grid-column:1/-1;height:1px;background:var(--line);margin:4px 0}
+.inq .hp{position:absolute;left:-9999px}
+.inq-done{display:grid;gap:12px}
+.inq-done h3{font-size:20px}
+.inq-done pre{margin:0;white-space:pre-wrap;font:400 14px/1.7 var(--font);background:var(--bg-soft);padding:16px 18px;border-radius:14px}
+@media (max-width:620px){.inq-head,.inq-body{padding-inline:18px}.inq .form{grid-template-columns:1fr}}
+
+@media (max-width:720px){.svc-trip{padding:22px}.svc-trip ul{grid-template-columns:1fr}}
+.svc.picked{outline:3px solid var(--orange);outline-offset:4px}
 @media (max-width:900px){.svc-grid{grid-template-columns:1fr}.svc{padding:28px}.extra{grid-template-columns:1fr;padding:24px 28px}}
 
 /* 진행 */
@@ -1614,7 +1677,7 @@ main{counter-reset:sec}
 {"@context":"https://schema.org","@type":"WebSite","name":"TRIPACK","alternateName":["트립팩","TRIPACK 트립팩"],"url":"https://tripack.co.kr/"}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"TRIPACK 트립팩","url":"https://tripack.co.kr/","image":"https://tripack.co.kr/assets/og.jpg","description":"단체여행·인센티브·MICE 준비물 구성, 포장·분류, 보관, 택배 발송과 공항 샌딩 대행","telephone":"+82-2-387-8445","email":"info@tripack.co.kr","priceRange":"1인 1,000원~","address":{"@type":"PostalAddress","streetAddress":"장자대로13번길 13","addressLocality":"구리시","addressRegion":"경기도","addressCountry":"KR"},"parentOrganization":{"@type":"Organization","name":"주식회사 컬처라인","url":"https://www.ctline.co.kr/"}}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"TRIPACK 트립팩","url":"https://tripack.co.kr/","sameAs":["https://www.instagram.com/tripack202610/"],"image":"https://tripack.co.kr/assets/og.jpg","description":"단체여행·인센티브·MICE 준비물 구성, 포장·분류, 보관, 택배 발송과 공항 샌딩 대행","telephone":"+82-2-387-8445","email":"info@tripack.co.kr","priceRange":"1인 1,000원~","address":{"@type":"PostalAddress","streetAddress":"장자대로13번길 13","addressLocality":"구리시","addressRegion":"경기도","addressCountry":"KR"},"parentOrganization":{"@type":"Organization","name":"주식회사 컬처라인","url":"https://www.ctline.co.kr/"}}
 </script>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "인원이 적어도 맡길 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 1명부터 맡길 수 있습니다. 단순 포장은 1인 1,000원이며, 30명 미만은 최소 작업비 30,000원이 적용됩니다."}}, {"@type": "Question", "name": "주말이나 공휴일 출발도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 공항 샌딩은 1년 365일 가능합니다. 출장이나 연휴로 준비할 시간이 없으시면 물품을 미리 보내 두세요. 보관했다가 출발일에 맞춰 공항에서 전달하거나, 택배 배송 일정에 맞춰 미리 발송해 드립니다."}}, {"@type": "Question", "name": "언제까지 맡겨야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "출발 5일 전(D-5)까지 접수하시면 일반 작업으로 진행합니다. 그 이후 접수는 급행 작업으로 진행하며 총액의 150%로 계산됩니다."}}, {"@type": "Question", "name": "계산기 금액이 최종 금액인가요?", "acceptedAnswer": {"@type": "Answer", "text": "예상 금액입니다. ~ 표시 항목은 최소금액으로 계산되고, 물품 제작비는 포함되지 않습니다. 최종 견적은 작업 내용을 확인한 뒤 확정해 드립니다."}}, {"@type": "Question", "name": "공항에서 직접 받아볼 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 공항 샌딩(50,000원부터, 샌딩백 포함)을 선택하시면 출국일에 맞춰 공항에서 포장한 물품을 직접 전달합니다. 선택하지 않으시면 포장한 물품은 택배로 보내 드리며, 택배비는 별도입니다."}}, {"@type": "Question", "name": "목적지에 맞는 준비물도 골라 주나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 국가별로 필요한 준비물을 구성해 키트로 만들어 드립니다. 원하는 물품이 있으면 요청사항에 적어 주세요."}}, {"@type": "Question", "name": "결제는 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "현금과 카드 모두 가능하며 금액은 같습니다. 안내해 드리는 금액은 모두 VAT 포함입니다."}}, {"@type": "Question", "name": "취소하면 비용이 얼마나 드나요?", "acceptedAnswer": {"@type": "Answer", "text": "출발 5일 전까지 취소하시면 견적 금액의 50%, 그 이후에는 100%가 청구됩니다."}}, {"@type": "Question", "name": "물품은 어떻게 보내면 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "택배, 퀵, 용달 등 편한 방법으로 보내 주시면 됩니다. 직접 픽업이나 원하는 장소로 드랍도 가능하며, 이 경우 실비가 별도로 발생합니다."}}, {"@type": "Question", "name": "파손이나 분실이 생기면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "택배 배송 중 생긴 파손·분실은 택배사를 통해 처리됩니다. TRIPACK 보관 서비스를 이용하시는 동안 보관 중인 물품은 TRIPACK이 책임집니다."}}]}
@@ -1630,6 +1693,7 @@ main{counter-reset:sec}
     </a>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#service">서비스</a>
+      <a href="personal.html">개인 여행</a>
       <a href="#process">진행 과정</a>
       <a href="#works">실적</a>
       <a href="#calc">요금 · 견적</a>
@@ -1687,7 +1751,7 @@ main{counter-reset:sec}
       <div class="sec-head">
         <span class="kicker">서비스</span>
         <h2 class="h-sec" id="service-title">누구의 준비를 대신하나요?</h2>
-        <p class="lead">여행사도, 여행을 떠나는 단체도 준비는 맡기세요.</p>
+        <p class="lead">여행사도, 단체도, 개인 여행도 준비는 맡기세요.</p>
       </div>
       <div class="svc-grid">
         <article class="svc">
@@ -1715,11 +1779,17 @@ main{counter-reset:sec}
           </ul></details>
         </article>
       </div>
-      <div class="extra">
-        <h3>기타 서비스<small>일정·인원별 별도 견적</small></h3>
-        <div><b>리무진 차량 연결</b><p>제휴 업체의 기사 포함 차량으로 공항과 행사장 사이 VIP·임원 이동을 연결해 드립니다. 요금은 제휴 업체 견적 기준입니다.</p></div>
-        <div><b>여행 인솔 대행</b><p>인센티브·MICE 현장 경험이 많은 인솔자가 일정에 동행합니다.</p></div>
+      <div class="svc-trip">
+        <h3>단체여행 준비도 함께 맡기세요<small>회사·학교·단체, 여행사 모두</small></h3>
+        <p>필요한 것을 눌러 문의해 주세요. 차량은 제휴 업체의 기사 포함 차량으로 연결해 드립니다.</p>
+        <p class="trip-fee">대행 수수료: 항공권 <b>10,000원~</b> · 입장권 <b>10,000원~</b> · 인솔자·가이드 1일 <b>200,000원~</b> · 맞춤 여행상품 상품가의 <b>7%~</b> · 샌딩 및 미팅 <b>50,000원~</b> · 각종 예약 <b>10,000원~</b></p>
+        <div class="trip-asks"><button type="button" class="ask-btn" data-inq="g-air">항공권<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button><button type="button" class="ask-btn" data-inq="g-ticket">입장권<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button><button type="button" class="ask-btn" data-inq="g-guide">인솔자·가이드<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button><button type="button" class="ask-btn" data-inq="g-custom">맞춤 여행상품<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button><button type="button" class="ask-btn" data-inq="g-send">샌딩 및 미팅<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button><button type="button" class="ask-btn" data-inq="g-book">각종 예약<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button></div>
       </div>
+      <a class="svc-solo" href="personal.html">
+        <svg viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="20" fill="#FFD54F"/><rect x="23" y="26" width="26" height="26" rx="5" fill="none" stroke="#0B1736" stroke-width="2.2"/><path d="M31 26v-4a5 5 0 0 1 10 0v4" fill="none" stroke="#0B1736" stroke-width="2.2"/><path d="M28 56h2M42 56h2" stroke="#0B1736" stroke-width="2.2" stroke-linecap="round"/><path d="M30 38h12" stroke="#E2551A" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <div><small>NEW · 개인 · 가족 · 친구</small><b>개인 여행도, 필요한 건 다 도와 드려요</b><span>항공권, 입장권, 가이드, 나만의 여행상품, 샌딩·미팅, 각종 예약까지 트립팩이 함께 준비합니다.</span></div>
+        <em>개인 여행 서비스<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></em>
+      </a>
     </div>
   </section>
 
@@ -1909,7 +1979,7 @@ main{counter-reset:sec}
           <div class="field"><label for="q-tel">연락처 <span class="req">*</span></label><input type="tel" id="q-tel" name="연락처" autocomplete="tel" inputmode="tel" placeholder="010-0000-0000" required></div>
           <div class="field full"><span class="label">계산한 견적</span><div class="summary-box num" id="q-summary"></div></div>
           <details class="more"><summary><span>더 입력하기<small>선택 항목</small></span></summary><div class="more-grid">
-          <div class="field"><label for="q-email">이메일</label><input type="email" id="q-email" name="이메일" autocomplete="email" placeholder="name@company.com"></div>
+          <div class="field"><label for="q-email">이메일 <small style="font-weight:500;color:var(--fg-3)">남기시면 접수 확인 메일을 보내 드려요</small></label><input type="email" id="q-email" name="이메일" autocomplete="email" placeholder="name@company.com"></div>
           <div class="field"><label for="q-kind">행사 종류</label>
             <select id="q-kind" name="행사 종류"><option>인센티브 투어</option><option>MICE · 컨퍼런스</option><option>단체 패키지</option><option>회사 워크숍 · 포상여행</option><option>수학여행 · 학교 연수</option><option>기타</option></select></div>
           <div class="field"><label for="q-date">출발 예정일</label><input type="date" id="q-date" name="출발 예정일"></div>
@@ -2005,7 +2075,7 @@ main{counter-reset:sec}
       <div class="foot-links"><a href="#works">실적</a><a href="#calc">요금 · 견적</a><a href="#quote">견적 문의</a><a href="privacy.html" style="color:#fff;font-weight:700">개인정보 처리방침</a></div>
     </div>
     <div class="biz"><span><a class="corp" href="https://www.ctline.co.kr/" target="_blank" rel="noopener" title="컬처라인 홈페이지로 이동">주식회사 컬처라인</a></span><span>대표 황서윤</span><span>사업자등록번호 559-86-00530</span><span>경기도 구리시 장자대로13번길 13(교문동)</span></div>
-    <div class="biz"><span>대표전화 <a href="tel:02-387-8445">02-387-8445</a></span><span>담당자 직통 <a href="tel:070-7326-8964">070-7326-8964</a></span><span>팩스 02-6499-0025</span><span>이메일 <a class="ch ch-mail" href="mailto:info@tripack.co.kr"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>info@tripack.co.kr</a></span><span>인스타그램 <a class="ch ch-ig" href="https://www.instagram.com/cultureline/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>@CULTURELINE</a></span><span>카카오톡 <a class="ch ch-ka" href="https://pf.kakao.com/_xfJxlYG" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5c-4.7 0-8.5 3-8.5 6.6 0 2.3 1.5 4.3 3.8 5.5l-.8 3.1 3.5-2.3c.6.1 1.3.2 2 .2 4.7 0 8.5-3 8.5-6.5S16.7 4.5 12 4.5z"/></svg>컬처라인 채널</a></span></div>
+    <div class="biz"><span>대표전화 <a href="tel:02-387-8445">02-387-8445</a></span><span>담당자 직통 <a href="tel:070-7326-8964">070-7326-8964</a></span><span>팩스 02-6499-0025</span><span>이메일 <a class="ch ch-mail" href="mailto:info@tripack.co.kr"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>info@tripack.co.kr</a></span><span>인스타그램 <a class="ch ch-ig" href="https://www.instagram.com/tripack202610/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>@tripack202610</a></span><span>카카오톡 <a class="ch ch-ka" href="https://pf.kakao.com/_xfJxlYG" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5c-4.7 0-8.5 3-8.5 6.6 0 2.3 1.5 4.3 3.8 5.5l-.8 3.1 3.5-2.3c.6.1 1.3.2 2 .2 4.7 0 8.5-3 8.5-6.5S16.7 4.5 12 4.5z"/></svg>컬처라인 채널</a></span></div>
     <p class="copy">Copyright © 2026 CULTURE LINE. All Rights Reserved.</p>
   </div>
 </footer>
@@ -2032,8 +2102,9 @@ const PRICING = {
     { id: "design",  label: "디자인 대행",             desc: "스티커·카드·네임택",    price: 50000, unit: "fixed",  from: true },
     { id: "goods",   label: "인쇄·굿즈 제작",           desc: "수량·사양별",          price: null },
     { id: "store",   label: "정기멤버십 (샌딩물품 보관)", desc: "월 단위 · 출발일까지 샌딩물품 보관", price: 9900,  unit: "month" },
-    { id: "limo",    label: "리무진 차량 연결 (제휴 업체)", desc: "기사 포함 · 제휴사 견적 (기타 서비스)", price: null },
-    { id: "escort",  label: "여행 인솔 대행",           desc: "전문 인솔자 동행 (기타 서비스)", price: null }
+    { id: "plan",    label: "맞춤 여행상품",              desc: "상품가의 7%~ · 일정 · 항공권 · 숙소 · 입장권 (기타 서비스)", price: null },
+    { id: "limo",    label: "차량 연결 (제휴 업체)",      desc: "전세버스 · 리무진 · 기사 포함 · 제휴사 견적 (기타 서비스)", price: null },
+    { id: "escort",  label: "인솔자 · 가이드",           desc: "1일 200,000원~ · 인솔자 동행 · 현지 가이드 (기타 서비스)", price: null }
   ]
 };
 /* 견적 의뢰 접수: Web3Forms(https://web3forms.com) 접근 키를 넣으면 이메일로 접수됩니다.
@@ -2417,6 +2488,114 @@ renderControls(); calc();
   btn.addEventListener("click", () => { rest.forEach(d => d.classList.remove("faq-hide")); btn.hidden = true; });
 })();
 
+// 서비스 선택 페이지(/go)에서 들어오면 고객 유형을 미리 골라 두고 해당 카드를 표시합니다. 예: /?for=agency, /?for=group
+(() => {
+  const f = new URLSearchParams(location.search).get("for");
+  const map = { agency: ["ctype-agency", 0], group: ["ctype-group", 1] };
+  if (!map[f]) return;
+  const el = $(map[f][0]); if (!el.checked){ el.checked = true; el.dispatchEvent(new Event("change")); }
+  const card = document.querySelectorAll("#service .svc")[map[f][1]];
+  if (card){ card.classList.add("picked"); const d = card.querySelector("details"); if (d) d.open = true; }
+})();
+</script>
+<dialog class="inq" id="inq" aria-labelledby="inq-title">
+  <div class="inq-head"><div><small id="inq-kicker"></small><h2 id="inq-title"></h2><p id="inq-desc"></p></div><button type="button" class="inq-x" id="inq-x" aria-label="닫기">×</button></div>
+  <div class="inq-body">
+    <form class="form" id="inq-form" novalidate></form>
+    <div class="inq-done" id="inq-done" hidden><h3>문의가 접수되었습니다</h3><p id="inq-done-text">확인 후 남겨 주신 연락처로 연락드리겠습니다.</p><pre id="inq-copy"></pre><div class="form-actions"><button type="button" class="btn btn-line" id="inq-close2">닫기</button></div></div>
+  </div>
+</dialog>
+<script>
+{
+const INQ_ENDPOINT = "https://script.google.com/macros/s/AKfycbw8HjSLiCoQrkUgMMbtkGUtqGPjp-Y2o10T-nV2-H_1lvZmM_kNr3-36lsAPqMvgwI4/exec";
+const INQ_F = {"dest": ["text", "여행지", "예: 일본 오사카"], "depart": ["date", "출발일", ""], "back": ["date", "귀국일", ""], "len": ["sel", "여행 기간", ["미정", "당일", "1~2박", "3~4박", "5~7박", "8박 이상"]], "people": ["num", "인원", ""], "kids": ["num", "그중 아동 수", ""], "airport": ["sel", "출발 공항", ["인천 1터미널", "인천 2터미널", "김포", "김해", "기타·미정"]], "hotel": ["text", "원하는 숙소", "예: 4성급, 역 근처, 트윈룸 2개"], "budget": ["text", "1인 예산", "예: 150만 원 안팎"], "move": ["chips", "선호 이동 수단", ["기차", "렌터카", "대중교통", "택시·차량", "상관없음"]], "must": ["area", "꼭 가고 싶은 곳", ""], "with": ["chips", "함께 가는 분", ["부모님", "아이", "친구", "연인·부부", "어르신"]], "care": ["area", "일정에서 배려할 점", "예: 무릎이 안 좋으셔서 오래 걷기 어려워요"], "needs": ["chips", "필요한 것", ["항공", "숙소", "일정·교통", "준비물", "공항 샌딩"]], "reach": ["text", "연락 받기 편한 시간", "예: 오늘 오후 6시 이후"], "outdate": ["date", "출국일", ""], "outtime": ["text", "출국 시간 (항공편)", "예: 오전 9시 30분 KE123"], "items": ["area", "필요한 준비물", "예: 유심, 어댑터, 상비 파우치 4인분"], "recv": ["sel", "받는 방법", ["공항에서 받기", "택배로 받기", "상담 후 결정"]], "addr": ["text", "택배 주소", "공항에서 받으면 비워 두세요"], "group": ["text", "단체·모임 이름", ""], "guide": ["sel", "인솔자", ["필요", "필요 없음", "상담 후 결정"]], "local": ["area", "현지 일정 요청", ""], "org": ["text", "회사·단체명", ""], "event": ["sel", "행사 종류", ["워크숍", "포상여행", "수학여행·학교 연수", "기관·협회 연수", "동호회·모임", "기타"]], "region": ["chips", "지역", ["국내", "해외"]], "rooms": ["text", "객실 수·타입", "예: 트윈 20실, 싱글 2실"], "lang": ["sel", "인솔 언어", ["한국어", "영어", "중국어", "일본어", "기타"]], "gcount": ["num", "필요한 인솔자 수", ""], "useday": ["date", "이용일", ""], "route": ["text", "구간", "예: 인천공항 → 행사장 → 호텔"], "usetime": ["text", "시간", "예: 오전 7시 픽업, 왕복"], "car": ["chips", "차량 종류", ["전세버스", "리무진", "밴·승합", "상관없음"]], "what": ["text", "예약할 것", ""], "ticket": ["text", "입장권 종류", ""], "meet": ["sel", "필요한 것", ["샌딩 (출국 날 공항 전달)", "미팅 (도착 공항 마중)", "둘 다"]], "day": ["date", "이용일", ""], "places": ["area", "원하는 식당·관광지", "예: 2일 차 점심 40명 현지식, 루브르 단체 입장"]};
+const INQ_FORMS = {"p-air": ["개인 여행", "항공권 문의", "여행 일정을 알려 주시면 항공편을 찾아 예약해 드립니다.", ["dest", "depart", "back", "people"], {"dest": "예: 일본 오사카", "depart": "예: 2027-03-15", "back": "예: 2027-03-19", "people": "예: 2"}, "예: 직항 선호, 수하물 추가 필요"], "g-air": ["단체여행", "항공권 문의", "여행 일정을 알려 주시면 항공편을 찾아 예약해 드립니다.", ["org", "dest", "depart", "back", "people"], {"dest": "예: 베트남 다낭", "depart": "예: 2027-04-20", "back": "예: 2027-04-24", "people": "예: 40", "org": "예: ○○전자 영업팀"}, "예: 단체 좌석, 김해 출발 희망"], "p-ticket": ["개인 여행", "입장권 문의", "테마파크·박물관·공연 입장권을 미리 준비해 드립니다.", ["dest", "ticket", "day", "people"], {"dest": "예: 일본 오사카", "ticket": "예: 유니버설 스튜디오 재팬 1일권", "day": "예: 2027-03-16", "people": "예: 2"}, "예: 익스프레스 패스 포함"], "g-ticket": ["단체여행", "입장권 문의", "테마파크·박물관·공연 입장권을 미리 준비해 드립니다.", ["org", "dest", "ticket", "day", "people"], {"dest": "예: 프랑스 파리", "ticket": "예: 루브르 박물관 단체 입장", "day": "예: 2027-05-10", "people": "예: 30", "org": "예: ○○전자 영업팀"}, "예: 오전 입장, 한국어 오디오 가이드"], "p-guide": ["개인 여행", "인솔자·가이드 문의", "일정에 맞는 인솔자나 현지 가이드를 연결해 드립니다.", ["dest", "depart", "len", "people"], {"dest": "예: 이탈리아 로마", "depart": "예: 2027-05-01", "people": "예: 4"}, "예: 한국어 가이드, 바티칸 반나절 투어"], "g-guide": ["단체여행", "인솔자·가이드 문의", "일정에 맞는 인솔자나 현지 가이드를 연결해 드립니다.", ["org", "dest", "depart", "len", "people"], {"dest": "예: 일본 후쿠오카", "depart": "예: 2027-06-02", "people": "예: 120", "org": "예: ○○전자 영업팀"}, "예: 인솔자 3명, 전 일정 동행"], "p-custom": ["개인 여행", "나만의 여행상품 문의", "원하는 여행을 말씀해 주시면 일정·항공·숙소를 묶어 맞춤 상품으로 만들어 드립니다.", ["dest", "depart", "len", "people"], {"dest": "예: 스페인 바르셀로나 → 마드리드", "depart": "예: 2027-05-01", "people": "예: 3"}, "예: 부모님과 함께, 많이 걷지 않는 일정, 1인 150만 원"], "g-custom": ["단체여행", "맞춤 여행상품 문의", "원하는 여행을 말씀해 주시면 일정·항공·숙소를 묶어 맞춤 상품으로 만들어 드립니다.", ["org", "dest", "depart", "len", "people"], {"dest": "예: 베트남 다낭", "depart": "예: 2027-04-20", "people": "예: 40", "org": "예: ○○전자 영업팀"}, "예: 3박 5일 포상여행, 1인 예산 150만 원, 팀 빌딩 포함"], "p-send": ["개인 여행", "샌딩 및 미팅 문의", "출국 날 공항에서 준비물을 전달하거나, 도착 공항에서 마중합니다.", ["meet", "outdate", "airport", "people"], {"outdate": "예: 2027-02-10", "people": "예: 4"}, "예: 오전 9시 30분 출발 KE123, 유심·어댑터 4인분"], "g-send": ["단체여행", "샌딩 및 미팅 문의", "출국 날 공항에서 준비물을 전달하거나, 도착 공항에서 마중합니다.", ["org", "meet", "outdate", "airport", "people"], {"outdate": "예: 2027-04-20", "people": "예: 40", "org": "예: ○○전자 영업팀"}, "예: 오전 7시 인천 1터미널 3층, 샌딩백 40개"], "p-book": ["개인 여행", "각종 예약 문의", "호텔, 식당, 차량(제휴 업체) 등 필요한 예약을 대신 잡아 드립니다.", ["what", "dest", "day", "people"], {"what": "예: 호텔 2박, 현지 식당", "dest": "예: 대만 타이베이", "day": "예: 2027-03-15", "people": "예: 2"}, "예: 시먼딩 근처 호텔, 트윈룸"], "g-book": ["단체여행", "각종 예약 문의", "호텔, 식당, 차량(제휴 업체) 등 필요한 예약을 대신 잡아 드립니다.", ["org", "what", "dest", "day", "people"], {"what": "예: 전세버스(제휴 업체), 호텔 20실, 단체 식당", "dest": "예: 제주", "day": "예: 2027-03-08", "people": "예: 45", "org": "예: ○○전자 영업팀"}, "예: 공항 → 호텔 왕복, 45인승 1대"]};
+const q = id => document.getElementById(id);
+const PREVIEW_INQ = !/(^|\.)tripack\.co\.kr$/.test(location.hostname);
+const dlg = q("inq"), form = q("inq-form");
+const escH = t => String(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+let cur = null;
+function field(k, ex){
+  const [t, label, opt] = INQ_F[k], id = "iq-" + k, ph = (ex && ex[k]) || (typeof opt === "string" ? opt : "");
+  const wide = t === "area" || t === "chips" || k === "addr" || k === "route" || k === "hotel";
+  let input;
+  if (t === "sel") input = `<select id="${id}"><option value="">선택해 주세요</option>${opt.map(o => `<option>${escH(o)}</option>`).join("")}</select>`;
+  else if (t === "chips") input = `<div class="chips" role="group" aria-label="${escH(label)}">${opt.map(o => `<label><input type="checkbox" name="${id}" value="${escH(o)}"><span>${escH(o)}</span></label>`).join("")}</div>`;
+  else if (t === "area") input = `<textarea id="${id}" rows="3" placeholder="${escH(ph)}"></textarea>`;
+  else if (t === "num") input = `<input type="number" id="${id}" class="num" min="1" max="2000" inputmode="numeric" placeholder="${escH(ph)}">`;
+  else if (t === "date") input = `<input type="text" id="${id}" inputmode="numeric" placeholder="${escH(ph || "예: 2027-03-15")}" onfocus="this.type='date'" onblur="if(!this.value)this.type='text'">`;
+  else input = `<input type="text" id="${id}" placeholder="${escH(ph)}">`;
+  const req = k === "org" ? ' <span class="req">*</span>' : "";
+  return `<div class="field${wide ? " full" : ""}">${t === "chips" ? `<span class="label">${escH(label)}</span>` : `<label for="${id}">${escH(label)}${req}</label>`}${input}</div>`;
+}
+function typeSeg(key){
+  const pre = key.slice(0, 2), keys = Object.keys(INQ_FORMS).filter(k => k.startsWith(pre));
+  return `<div class="field full"><span class="label">의뢰 유형 <span class="req">*</span></span><div class="chips" role="radiogroup" aria-label="의뢰 유형">${keys.map(k =>
+    `<label><input type="radio" name="iq-type" value="${k}"${k === key ? " checked" : ""}><span>${escH(INQ_FORMS[k][1].replace(/ 문의$/, ""))}</span></label>`).join("")}</div></div>`;
+}
+function openInq(key, keep){
+  const f = INQ_FORMS[key]; if (!f) return;
+  const saved = {};
+  if (keep) ["name", "tel", "email", "msg", "org", "dest", "people"].forEach(k => { const el = q("iq-" + k); if (el && el.value) saved[k] = el.value; });
+  cur = key;
+  q("inq-kicker").textContent = f[0]; q("inq-title").textContent = f[1]; q("inq-desc").textContent = f[2];
+  const personal = key.startsWith("p-");
+  form.innerHTML = typeSeg(key) + f[3].map(k => field(k, f[4])).join("") + `<div class="sep"></div>
+    <div class="field"><label for="iq-name">${personal ? "성함" : "담당자 성함"} <span class="req">*</span></label><input type="text" id="iq-name" autocomplete="name" placeholder="예: 홍길동"></div>
+    <div class="field"><label for="iq-tel">연락처 <span class="req">*</span></label><input type="tel" id="iq-tel" autocomplete="tel" inputmode="tel" placeholder="예: 010-1234-5678"></div>
+    <div class="field full"><label for="iq-email">이메일 <small style="font-weight:500;color:var(--fg-3)">선택 · 남기시면 접수 확인 메일을 보내 드려요</small></label><input type="email" id="iq-email" autocomplete="email" inputmode="email" placeholder="예: name@example.com"></div>
+    <div class="field full"><label for="iq-msg">요청사항</label><textarea id="iq-msg" rows="3" placeholder="${escH(f[5] || "")}"></textarea></div>
+    <div class="hp" aria-hidden="true"><label for="iq-hp">비워 두세요</label><input type="text" id="iq-hp" tabindex="-1" autocomplete="off"></div>
+    <label class="consent full" for="iq-agree"><input type="checkbox" id="iq-agree"><span>문의 상담을 위해 ${personal ? "성함" : "회사·단체명, 담당자 성함"}, 연락처(필수)와 입력한 내용을 수집하며 상담 종료 후 1년간 보관합니다. 문의 내용은 사이트에 공개하지 않습니다. 동의하지 않으면 문의할 수 없습니다. <a href="privacy.html" target="_blank" rel="noopener">개인정보 처리방침 보기</a> <span class="req">*</span></span></label>
+    <div class="form-actions full"><button class="btn btn-primary" type="submit" id="iq-submit">문의 보내기</button><p class="form-status" id="iq-status" role="status"></p></div>`;
+  Object.entries(saved).forEach(([k, v]) => { const el = q("iq-" + k); if (el) el.value = v; });
+  form.querySelectorAll('input[name="iq-type"]').forEach(r => r.addEventListener("change", () => { openInq(r.value, true); const c = form.querySelector('input[name="iq-type"]:checked'); if (c) c.focus(); }));
+  if (keep) return;
+  form.hidden = false; q("inq-done").hidden = true;
+  if (dlg.showModal && !dlg.open) dlg.showModal(); else dlg.setAttribute("open", "");
+  const first = form.querySelector("input:not([type=checkbox]):not([type=radio]),select,textarea"); if (first) first.focus();
+}
+const closeInq = () => { if (dlg.close) dlg.close(); else dlg.removeAttribute("open"); };
+q("inq-x").addEventListener("click", closeInq); q("inq-close2").addEventListener("click", closeInq);
+dlg.addEventListener("click", e => { if (e.target === dlg) closeInq(); });
+document.addEventListener("click", e => { const b = e.target.closest("[data-inq]"); if (b){ e.preventDefault(); openInq(b.dataset.inq); } });
+function val(k){
+  const t = INQ_F[k][0], id = "iq-" + k;
+  if (t === "chips") return [...form.querySelectorAll(`input[name="${id}"]:checked`)].map(x => x.value).join(", ");
+  const el = q(id); return el ? el.value.trim() : "";
+}
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  const f = INQ_FORMS[cur], st = q("iq-status"); st.className = "form-status";
+  const personal = cur.startsWith("p-");
+  const name = q("iq-name").value.trim(), tel = q("iq-tel").value.trim(), org = f[3].includes("org") ? val("org") : "";
+  const err = (m, el) => { st.textContent = m; st.classList.add("err"); if (el) el.focus(); };
+  if (f[3].includes("org") && !org) return err("회사·단체명을 적어 주세요.", q("iq-org"));
+  if (!name) return err("성함을 적어 주세요.", q("iq-name"));
+  if (!tel) return err("연락처를 적어 주세요.", q("iq-tel"));
+  const em = q("iq-email").value.trim(); if (em && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) return err("이메일 주소를 확인해 주세요.", q("iq-email"));
+  if (!q("iq-agree").checked) return err("개인정보 수집에 동의해 주세요.");
+  const lines = ["[" + f[1] + "]", "의뢰 유형: " + f[1].replace(/ 문의$/, "")];
+  f[3].forEach(k => { const v = val(k); if (v) lines.push(INQ_F[k][1] + ": " + v); });
+  const from = new URLSearchParams(location.search).get("from"); if (from) lines.push("유입: " + from);
+  const msg = q("iq-msg").value.trim();
+  const payload = { org: org || (personal ? "개인 · " + name : name), name, tel, email: q("iq-email").value.trim(),
+    ctype: personal ? "개인" : "회사·학교·단체", kind: f[1].replace(/ 문의$/, ""), packing: "", people: Number(val("people")) || "",
+    depart: val("depart") || val("outdate") || val("useday"), dest: val("dest"), place: val("addr"), total: "문의",
+    msg, summary: lines.join("\n"), show: false, hp: q("iq-hp").value };
+  q("iq-submit").disabled = true; st.textContent = "보내는 중...";
+  let ok = PREVIEW_INQ;
+  if (!PREVIEW_INQ){
+    try { const r = await fetch(INQ_ENDPOINT, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload) }); ok = (await r.json()).ok; }
+    catch (_) { try { await fetch(INQ_ENDPOINT, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload) }); ok = true; } catch (__) { ok = false; } }
+  }
+  q("iq-submit").disabled = false;
+  if (!ok) return err("전송에 실패했습니다. 카카오톡이나 전화(02-387-8445)로 연락해 주세요.");
+  q("inq-copy").textContent = [...lines, (org ? "담당자: " : "성함: ") + name, "연락처: " + tel, msg ? "요청사항: " + msg : ""].filter(Boolean).join("\n");
+  q("inq-done-text").textContent = "확인 후 남겨 주신 연락처로 연락드리겠습니다." + (em ? " 접수 확인 메일도 " + em + " 으로 보내 드렸어요." : "");
+  form.hidden = true; q("inq-done").hidden = false; dlg.scrollTop = 0;
+});
+}
 </script>
 </body>
 </html>

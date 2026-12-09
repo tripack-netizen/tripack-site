@@ -1670,7 +1670,8 @@ main{counter-reset:sec}
 .foot .biz a.corp::after{content:"↗";display:inline-block;margin-left:3px;font-size:.85em;opacity:.7}
 .foot .biz a.corp:hover{color:#fff;text-decoration-color:#fff}
 .svc-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-.svc{padding:32px}
+.svc{padding:32px;display:flex;flex-direction:column;gap:28px}
+.svc .svc-go{margin-top:auto}
 .svc-new{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;background:var(--orange);color:#0B1736;font-size:11px;font-weight:800;font-style:normal;vertical-align:4px}
 .svc-go{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 20px;border-radius:14px;background:var(--orange);color:#0B1736;font-weight:700;text-decoration:none}
 .svc-go svg{width:18px;height:18px}
@@ -1678,6 +1679,14 @@ main{counter-reset:sec}
 @media (max-width:1000px){.svc-grid{grid-template-columns:minmax(0,1fr)}}
 .seg-note{margin-top:8px;font-size:14px;color:var(--fg-3)}
 .seg-note a{color:var(--accent-ink);font-weight:700}
+.works-photos{margin-top:48px}
+.works-photos h3{font-size:clamp(19px,1.9vw,23px);font-weight:800;letter-spacing:-.03em}
+.works-photos h3 small{margin-left:8px;font-size:14px;font-weight:600;color:var(--fg-3)}
+.wp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:18px}
+.wp-grid figure{margin:0;display:grid;gap:8px}
+.wp-grid img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block;background:var(--bg-tint)}
+.wp-grid figcaption{font-size:14px;color:var(--fg-2)}
+@media (max-width:720px){.wp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.works-photos h3 small{display:block;margin:4px 0 0}}
 </style>
 <style>
 
@@ -1730,7 +1739,7 @@ body{background:var(--bg-soft)}
     <a class="pick" href="./?for=group#service" data-go="group"><svg class="ill" viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="20" fill="#FFD54F"/><path d="M20 52V26l16-8 16 8v26M30 52V40h12v12M27 31h4M41 31h4" fill="none" stroke="#0B1736" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M16 52h40" stroke="#E2551A" stroke-width="2.2" stroke-linecap="round"/></svg><div><b>회사 · 학교 · 단체</b><span class="who">회사·학교·모임의 여행 담당자예요</span><span class="what">준비물 포장 · 항공권 · 인솔 · 각종 예약</span></div><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
     <a class="pick" href="personal.html" data-go="personal"><svg class="ill" viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="20" fill="#FFD54F"/><rect x="23" y="26" width="26" height="26" rx="5" fill="none" stroke="#0B1736" stroke-width="2.2"/><path d="M31 26v-4a5 5 0 0 1 10 0v4" fill="none" stroke="#0B1736" stroke-width="2.2"/><path d="M28 56h2M42 56h2" stroke="#0B1736" stroke-width="2.2" stroke-linecap="round"/><path d="M30 38h12" stroke="#E2551A" stroke-width="2.2" stroke-linecap="round"/></svg><div><b>개인 여행<i class="new">NEW</i></b><span class="who">혼자, 가족, 친구와 떠나요</span><span class="what">항공권 · 입장권 · 가이드 · 공항 샌딩</span></div><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
   </nav>
-  <div class="go-promo" data-promo><p><b>30%</b>여행사 · 회사·학교·단체 첫 의뢰 할인 · 2026년 12월 31일까지</p></div>
+  <div class="go-promo" data-promo><p><b>30%</b>첫 의뢰 할인 · 개인 여행 포함 · 2026년 12월 31일까지</p></div>
   <section class="go-help" aria-label="상담">
     <h2>어디에 해당하는지 모르겠다면</h2>
     <div class="row">

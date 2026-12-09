@@ -1670,7 +1670,8 @@ main{counter-reset:sec}
 .foot .biz a.corp::after{content:"↗";display:inline-block;margin-left:3px;font-size:.85em;opacity:.7}
 .foot .biz a.corp:hover{color:#fff;text-decoration-color:#fff}
 .svc-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-.svc{padding:32px}
+.svc{padding:32px;display:flex;flex-direction:column;gap:28px}
+.svc .svc-go{margin-top:auto}
 .svc-new{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;background:var(--orange);color:#0B1736;font-size:11px;font-weight:800;font-style:normal;vertical-align:4px}
 .svc-go{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 20px;border-radius:14px;background:var(--orange);color:#0B1736;font-weight:700;text-decoration:none}
 .svc-go svg{width:18px;height:18px}
@@ -1678,6 +1679,14 @@ main{counter-reset:sec}
 @media (max-width:1000px){.svc-grid{grid-template-columns:minmax(0,1fr)}}
 .seg-note{margin-top:8px;font-size:14px;color:var(--fg-3)}
 .seg-note a{color:var(--accent-ink);font-weight:700}
+.works-photos{margin-top:48px}
+.works-photos h3{font-size:clamp(19px,1.9vw,23px);font-weight:800;letter-spacing:-.03em}
+.works-photos h3 small{margin-left:8px;font-size:14px;font-weight:600;color:var(--fg-3)}
+.wp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:18px}
+.wp-grid figure{margin:0;display:grid;gap:8px}
+.wp-grid img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block;background:var(--bg-tint)}
+.wp-grid figcaption{font-size:14px;color:var(--fg-2)}
+@media (max-width:720px){.wp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.works-photos h3 small{display:block;margin:4px 0 0}}
 </style>
 <style>
 
@@ -1706,6 +1715,12 @@ dialog.inq::backdrop{background:rgba(11,23,54,.55);backdrop-filter:blur(2px)}
 .inq-done h3{font-size:20px}
 .inq-done pre{margin:0;white-space:pre-wrap;font:400 14px/1.7 var(--font);background:var(--bg-soft);padding:16px 18px;border-radius:14px}
 @media (max-width:620px){.inq-head,.inq-body{padding-inline:18px}.inq .form{grid-template-columns:1fr}}
+
+.who-bar{background:var(--bg);border-bottom:1px solid var(--line)}
+.who-bar .wrap{display:flex;gap:6px;padding-top:8px;padding-bottom:8px;overflow-x:auto}
+.who-bar a{flex:1;text-align:center;white-space:nowrap;padding:9px 12px;border-radius:999px;font-size:14px;font-weight:700;color:var(--fg-2);text-decoration:none;background:var(--bg-soft)}
+.who-bar a[aria-current]{background:var(--ink);color:#fff}
+@media (min-width:900px){.who-bar a{flex:0 0 auto;padding:8px 18px}}
 
 .tbd{display:inline-block;padding:2px 8px;border-radius:6px;background:#FFDCCF;color:#A8381C;font-size:12px;font-weight:800;letter-spacing:0;vertical-align:2px;margin-left:6px;white-space:nowrap;font-style:normal}
 .pv-bar{position:sticky;top:0;z-index:60;background:#A8381C;color:#fff;text-align:center;font-size:13px;font-weight:600;padding:8px 12px}
@@ -1795,6 +1810,7 @@ dialog.inq::backdrop{background:rgba(11,23,54,.55);backdrop-filter:blur(2px)}
     </nav>
   </div>
 </header>
+<nav class="who-bar" aria-label="서비스 바꾸기"><div class="wrap"><a href="./?for=agency#service">여행사</a><a href="./?for=group#service">회사·학교·단체</a><a href="personal.html" aria-current="page">개인 여행</a></div></nav>
 <main id="top">
   <section class="ph" aria-labelledby="ph-title">
     <div class="wrap">

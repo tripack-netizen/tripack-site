@@ -1669,6 +1669,15 @@ main{counter-reset:sec}
 .foot .biz a.corp{color:#C6CFE6;font-weight:600;text-decoration:underline;text-decoration-color:rgba(198,207,230,.35);text-underline-offset:4px;transition:color .15s,text-decoration-color .15s}
 .foot .biz a.corp::after{content:"↗";display:inline-block;margin-left:3px;font-size:.85em;opacity:.7}
 .foot .biz a.corp:hover{color:#fff;text-decoration-color:#fff}
+.svc-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.svc{padding:32px}
+.svc-new{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;background:var(--orange);color:#0B1736;font-size:11px;font-weight:800;font-style:normal;vertical-align:4px}
+.svc-go{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 20px;border-radius:14px;background:var(--orange);color:#0B1736;font-weight:700;text-decoration:none}
+.svc-go svg{width:18px;height:18px}
+.svc-go:hover{filter:brightness(1.05)}
+@media (max-width:1000px){.svc-grid{grid-template-columns:minmax(0,1fr)}}
+.seg-note{margin-top:8px;font-size:14px;color:var(--fg-3)}
+.seg-note a{color:var(--accent-ink);font-weight:700}
 </style>
 <style>
 
@@ -1688,6 +1697,8 @@ body{background:var(--bg-soft)}
 .pick small{display:block;font-size:13px;font-weight:700;color:var(--accent-ink);margin-bottom:2px}
 .pick b{display:block;font-size:20px;font-weight:800;letter-spacing:-.03em}
 .pick span{display:block;margin-top:4px;font-size:14px;line-height:1.5;color:var(--fg-2)}
+.pick .who{margin-top:6px;font-size:15px;font-weight:600;color:var(--fg)}
+.pick .what{margin-top:2px;font-size:13.5px;color:var(--fg-3)}
 .pick .arr{width:22px;height:22px;color:var(--fg-3)}
 .pick .new{display:inline-block;margin-left:6px;padding:2px 8px;border-radius:999px;background:var(--orange);color:#0B1736;font-size:11px;font-weight:800;font-style:normal;vertical-align:3px}
 .go-promo{max-width:640px;margin:14px auto 0;padding:0 18px}
@@ -1711,15 +1722,15 @@ body{background:var(--bg-soft)}
       <a class="logo" href="./" aria-label="TRIPACK 홈"><svg viewBox="0 0 64 52" aria-hidden="true"><rect x="2" y="2" width="60" height="48" rx="13" fill="#0B1736"/><rect x="2" y="13" width="60" height="1.6" fill="#22345F"/><path d="M21 22h22v6h-8v16h-6V28h-8z" fill="#FF6B2C"/></svg>TRIPACK</a>
       <span class="go-tag">TRIPACK · 여행 준비 대행</span>
       <h1>어떤 여행 준비가<br><em>필요하세요?</em></h1>
-      <p>해당하는 쪽을 눌러 주세요.</p>
+      <p>나에게 맞는 곳을 하나 눌러 주세요.</p>
     </div>
   </section>
   <nav class="go-list" aria-label="서비스 선택">
-    <a class="pick" href="./?for=agency#service" data-go="agency"><svg class="ill" viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="20" fill="#FFD54F"/><path d="M16 42l40-16-6 20-12-4-6 10-2-10z" fill="none" stroke="#0B1736" stroke-width="2.2" stroke-linejoin="round"/><path d="M38 42l18-16" stroke="#E2551A" stroke-width="2.2" stroke-linecap="round"/></svg><div><small>B2B</small><b>여행사</b><span>인센티브·MICE 샌딩 물품 포장, 365일 공항 샌딩</span></div><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
-    <a class="pick" href="./?for=group#service" data-go="group"><svg class="ill" viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="20" fill="#FFD54F"/><path d="M20 52V26l16-8 16 8v26M30 52V40h12v12M27 31h4M41 31h4" fill="none" stroke="#0B1736" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M16 52h40" stroke="#E2551A" stroke-width="2.2" stroke-linecap="round"/></svg><div><small>회사 · 학교 · 단체</small><b>단체여행 준비</b><span>준비물 포장부터 여행 기획·예약·인솔까지</span></div><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
-    <a class="pick" href="personal.html" data-go="personal"><svg class="ill" viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="20" fill="#FFD54F"/><rect x="23" y="26" width="26" height="26" rx="5" fill="none" stroke="#0B1736" stroke-width="2.2"/><path d="M31 26v-4a5 5 0 0 1 10 0v4" fill="none" stroke="#0B1736" stroke-width="2.2"/><path d="M28 56h2M42 56h2" stroke="#0B1736" stroke-width="2.2" stroke-linecap="round"/><path d="M30 38h12" stroke="#E2551A" stroke-width="2.2" stroke-linecap="round"/></svg><div><small>개인 · 가족 · 친구</small><b>내 여행 준비<i class="new">NEW</i></b><span>항공권, 입장권, 가이드, 샌딩까지 여행에 필요한 건 다 도와 드려요</span></div><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+    <a class="pick" href="./?for=agency#service" data-go="agency"><svg class="ill" viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="20" fill="#FFD54F"/><path d="M16 42l40-16-6 20-12-4-6 10-2-10z" fill="none" stroke="#0B1736" stroke-width="2.2" stroke-linejoin="round"/><path d="M38 42l18-16" stroke="#E2551A" stroke-width="2.2" stroke-linecap="round"/></svg><div><b>여행사</b><span class="who">여행사 직원이에요</span><span class="what">샌딩 물품 포장 · 365일 공항 샌딩</span></div><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+    <a class="pick" href="./?for=group#service" data-go="group"><svg class="ill" viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="20" fill="#FFD54F"/><path d="M20 52V26l16-8 16 8v26M30 52V40h12v12M27 31h4M41 31h4" fill="none" stroke="#0B1736" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M16 52h40" stroke="#E2551A" stroke-width="2.2" stroke-linecap="round"/></svg><div><b>회사 · 학교 · 단체</b><span class="who">회사·학교·모임의 여행 담당자예요</span><span class="what">준비물 포장 · 항공권 · 인솔 · 각종 예약</span></div><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+    <a class="pick" href="personal.html" data-go="personal"><svg class="ill" viewBox="0 0 72 72" aria-hidden="true"><rect width="72" height="72" rx="20" fill="#FFD54F"/><rect x="23" y="26" width="26" height="26" rx="5" fill="none" stroke="#0B1736" stroke-width="2.2"/><path d="M31 26v-4a5 5 0 0 1 10 0v4" fill="none" stroke="#0B1736" stroke-width="2.2"/><path d="M28 56h2M42 56h2" stroke="#0B1736" stroke-width="2.2" stroke-linecap="round"/><path d="M30 38h12" stroke="#E2551A" stroke-width="2.2" stroke-linecap="round"/></svg><div><b>개인 여행<i class="new">NEW</i></b><span class="who">혼자, 가족, 친구와 떠나요</span><span class="what">항공권 · 입장권 · 가이드 · 공항 샌딩</span></div><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
   </nav>
-  <div class="go-promo" data-promo><p><b>30%</b>여행사·단체 첫 의뢰 할인 · 2026년 12월 31일까지</p></div>
+  <div class="go-promo" data-promo><p><b>30%</b>여행사 · 회사·학교·단체 첫 의뢰 할인 · 2026년 12월 31일까지</p></div>
   <section class="go-help" aria-label="상담">
     <h2>어디에 해당하는지 모르겠다면</h2>
     <div class="row">

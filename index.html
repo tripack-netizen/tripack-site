@@ -1680,6 +1680,14 @@ main{counter-reset:sec}
 @media (max-width:1000px){.svc-grid{grid-template-columns:minmax(0,1fr)}}
 .seg-note{margin-top:8px;font-size:14px;color:var(--fg-3)}
 .seg-note a{color:var(--accent-ink);font-weight:700}
+.works-photos{margin-top:48px}
+.works-photos h3{font-size:clamp(19px,1.9vw,23px);font-weight:800;letter-spacing:-.03em}
+.works-photos h3 small{margin-left:8px;font-size:14px;font-weight:600;color:var(--fg-3)}
+.wp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:18px}
+.wp-grid figure{margin:0;display:grid;gap:8px}
+.wp-grid img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block;background:var(--bg-tint)}
+.wp-grid figcaption{font-size:14px;color:var(--fg-2)}
+@media (max-width:720px){.wp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.works-photos h3 small{display:block;margin:4px 0 0}}
 </style>
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
@@ -1892,6 +1900,15 @@ main{counter-reset:sec}
       </div>
       <div class="works num" id="worksList" role="list"></div>
       <div class="works-more"><button class="btn btn-line" type="button" id="worksMore">사례 더 보기</button></div>
+      <div class="works-photos">
+        <h3>최근 작업 <small>2026.11 · 부산 인센티브 트립 · 80명</small></h3>
+        <div class="wp-grid">
+          <figure><img src="assets/work-busan-1.jpg" alt="행사장에 줄지어 놓인 선물 가방" width="960" height="1200" loading="lazy" decoding="async"><figcaption>행사장 선물 가방</figcaption></figure>
+          <figure><img src="assets/work-busan-2.jpg" alt="호텔 객실 침대 위에 놓인 웰컴키트" width="960" height="1200" loading="lazy" decoding="async"><figcaption>객실 웰컴키트 세팅</figcaption></figure>
+          <figure><img src="assets/work-busan-3.jpg" alt="쇼핑백과 간식, 세면도구 한 사람 분 구성" width="960" height="1200" loading="lazy" decoding="async"><figcaption>1인 구성</figcaption></figure>
+          <figure><img src="assets/work-busan-4.jpg" alt="객실별로 나눠 담아 바닥에 정렬한 쇼핑백들" width="960" height="1200" loading="lazy" decoding="async"><figcaption>80명분 포장 · 분류</figcaption></figure>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -2439,7 +2456,7 @@ if (matchMedia("(min-width: 900px)").matches) document.querySelectorAll(".svc-mo
 const WORKS_TOTAL = { abroad: 100, domestic: 50 };
 const WORKS = [
   { when: "2026.11", who: "○○경찰청", what: "모범직원 포상여행 · 샌딩 38명", where: "제주", type: "국내", pax: null },
-  { when: "2026.11", who: "○○생명보험", what: "단체여행 · 샌딩 80명", where: "부산", type: "국내", pax: null },
+  { when: "2026.11", who: "○○생명보험 지역본부", what: "우수 설계사 인센티브 트립 · 객실 웰컴키트 · 샌딩 80명", where: "부산", type: "국내", pax: null },
   { when: "2026.10", who: "Tour○○", what: "해외 역사·문화탐방 · 샌딩 40명", where: "중국 백두산", type: "해외", pax: null },
   { when: "2026.06", who: "○○생명보험 지역본부", what: "우수 설계사 인센티브 트립", where: "제주", type: "국내", pax: null },
   { when: "2026.05", who: "○○사이버대학교", what: "역사·문화탐방", where: "제주", type: "국내", pax: null },

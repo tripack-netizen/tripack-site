@@ -2616,7 +2616,7 @@ form.addEventListener("submit", async e => {
   const from = new URLSearchParams(location.search).get("from"); if (from) lines.push("유입: " + from);
   const msg = q("iq-msg").value.trim();
   const payload = { org: org || (personal ? "개인 · " + name : name), name, tel, email: q("iq-email").value.trim(),
-    ctype: personal ? "개인" : "회사·학교·단체", kind: f[1].replace(/ 문의$/, ""), packing: "", people: Number(val("people")) || "",
+    ctype: personal ? "개인" : ((document.querySelector('input[name="ctype"]:checked') || {}).value || "회사·학교·단체"), kind: f[1].replace(/ 문의$/, ""), packing: "", people: Number(val("people")) || "",
     depart: val("depart") || val("outdate") || val("useday"), dest: val("dest"), place: val("addr"), total: "문의",
     msg, summary: lines.join("\n"), show: false, hp: q("iq-hp").value };
   q("iq-submit").disabled = true; st.textContent = "보내는 중...";

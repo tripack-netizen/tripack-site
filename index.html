@@ -1403,6 +1403,11 @@ input[type=range]{width:100%;accent-color:var(--orange);margin:4px 0 0}
 .kit-row b{font-weight:650}
 .kit-row span{color:var(--fg-2)}
 .kits .hint{padding:12px 22px 18px}
+.about-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.about-stats .stat{min-width:0;background:var(--bg);padding:16px}
+.about-stats .stat.hl{background:#FFD54F}
+.about-grid{align-items:center}
+@media (max-width:640px){.about-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:900px){.about-grid{grid-template-columns:1fr;gap:48px}}
 
 /* FAQ */
@@ -1698,7 +1703,7 @@ main{counter-reset:sec}
 {"@context":"https://schema.org","@type":"LocalBusiness","name":"TRIPACK 트립팩","url":"https://tripack.co.kr/","sameAs":["https://www.instagram.com/tripack202610/"],"image":"https://tripack.co.kr/assets/og.jpg","description":"단체여행·인센티브·MICE 준비물 구성, 포장·분류, 보관, 택배 발송과 공항 샌딩 대행","telephone":"+82-2-387-8445","email":"info@tripack.co.kr","priceRange":"1인 1,000원~","address":{"@type":"PostalAddress","streetAddress":"장자대로13번길 13","addressLocality":"구리시","addressRegion":"경기도","addressCountry":"KR"},"parentOrganization":{"@type":"Organization","name":"주식회사 컬처라인","url":"https://www.ctline.co.kr/"}}
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "인원이 적어도 맡길 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 1명부터 맡길 수 있습니다. 단순 포장은 1인 1,000원이며, 30명 미만은 최소 작업비 30,000원이 적용됩니다."}}, {"@type": "Question", "name": "주말이나 공휴일 출발도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 공항 샌딩은 1년 365일 가능합니다. 출장이나 연휴로 준비할 시간이 없으시면 물품을 미리 보내 두세요. 보관했다가 출발일에 맞춰 공항에서 전달하거나, 택배 배송 일정에 맞춰 미리 발송해 드립니다."}}, {"@type": "Question", "name": "언제까지 맡겨야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "출발 5일 전(D-5)까지 접수하시면 일반 작업으로 진행합니다. 그 이후 접수는 급행 작업으로 진행하며 총액의 150%로 계산됩니다."}}, {"@type": "Question", "name": "계산기 금액이 최종 금액인가요?", "acceptedAnswer": {"@type": "Answer", "text": "예상 금액입니다. ~ 표시 항목은 최소금액으로 계산되고, 물품 제작비는 포함되지 않습니다. 최종 견적은 작업 내용을 확인한 뒤 확정해 드립니다."}}, {"@type": "Question", "name": "공항에서 직접 받아볼 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 공항 샌딩(50,000원부터, 샌딩백 포함)을 선택하시면 출국일에 맞춰 공항에서 포장한 물품을 직접 전달합니다. 선택하지 않으시면 포장한 물품은 택배로 보내 드리며, 택배비는 별도입니다."}}, {"@type": "Question", "name": "목적지에 맞는 준비물도 골라 주나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 국가별로 필요한 준비물을 구성해 키트로 만들어 드립니다. 원하는 물품이 있으면 요청사항에 적어 주세요."}}, {"@type": "Question", "name": "결제는 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "현금과 카드 모두 가능하며 금액은 같습니다. 안내해 드리는 금액은 모두 VAT 포함입니다."}}, {"@type": "Question", "name": "취소하면 비용이 얼마나 드나요?", "acceptedAnswer": {"@type": "Answer", "text": "출발 5일 전까지 취소하시면 견적 금액의 50%, 그 이후에는 100%가 청구됩니다."}}, {"@type": "Question", "name": "물품은 어떻게 보내면 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "택배, 퀵, 용달 등 편한 방법으로 보내 주시면 됩니다. 직접 픽업이나 원하는 장소로 드랍도 가능하며, 이 경우 실비가 별도로 발생합니다."}}, {"@type": "Question", "name": "파손이나 분실이 생기면 어떻게 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "택배 배송 중 생긴 파손·분실은 택배사를 통해 처리됩니다. TRIPACK 보관 서비스를 이용하시는 동안 보관 중인 물품은 TRIPACK이 책임집니다."}}]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "언제까지 맡겨야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "출발 5일 전까지 접수하시면 일반 작업, 그 이후는 급행 작업(총액의 150%)으로 진행합니다."}}, {"@type": "Question", "name": "계산기 금액이 최종 금액인가요?", "acceptedAnswer": {"@type": "Answer", "text": "예상 금액입니다. ~ 표시 항목은 최소금액 기준이며 물품 제작비·택배비는 별도입니다. 작업 내용을 확인한 뒤 확정해 드립니다."}}, {"@type": "Question", "name": "결제와 취소는 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "현금·카드 모두 같은 금액이며 VAT 포함입니다. 취소는 출발 5일 전까지 견적 금액의 50%, 그 이후 100%가 청구됩니다."}}, {"@type": "Question", "name": "물품은 어떻게 보내면 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "택배·퀵·용달 등 편한 방법으로 보내 주세요. 직접 픽업이나 원하는 장소 드랍은 실비가 별도입니다."}}, {"@type": "Question", "name": "파손이나 분실이 생기면요?", "acceptedAnswer": {"@type": "Answer", "text": "배송 중 생긴 일은 택배사를 통해 처리되고, 보관 중인 물품은 TRIPACK이 책임집니다."}}]}
 </script>
 </head>
 <body>
@@ -1779,9 +1784,9 @@ main{counter-reset:sec}
           </div>
           <p class="svc-hook"><b>샌딩 때문에 직원 뽑지 마세요</b><span>1~2인 여행사도 대형 여행사처럼. 출국 전날 야근 포장, 새벽 공항 샌딩은 TRIPACK이 맡습니다.</span></p>
           <details class="svc-more"><summary>자세히 보기</summary><ul>
-            <li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 11.5l4 4 8-9"/></svg><b>샌딩 물품 포장 대행</b><span>참가자에게 나눠 줄 물품을 인원별로 포장하고 분류합니다.</span></li>
-            <li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 11.5l4 4 8-9"/></svg><b>택배 발송 · 365일 공항 샌딩</b><span>포장한 물품은 택배로 보내 드립니다. 공항 샌딩을 선택하면 주말·공휴일·새벽 출국도 공항에서 직접 전달합니다.</span></li>
-            <li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 11.5l4 4 8-9"/></svg><b>국가별 준비물 구성</b><span>목적지에 맞는 준비물을 골라 키트로 만듭니다.</span></li>
+            <li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 11.5l4 4 8-9"/></svg><b>샌딩 물품 포장 대행</b><span>참가자 물품을 인원별로 포장·분류합니다.</span></li>
+            <li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 11.5l4 4 8-9"/></svg><b>택배 발송 · 365일 공항 샌딩</b><span>택배로 보내거나, 주말·새벽 출국도 공항에서 직접 전달합니다.</span></li>
+            <li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 11.5l4 4 8-9"/></svg><b>국가별 준비물 구성</b><span>목적지에 맞는 준비물 키트를 만듭니다.</span></li>
           </ul></details>
           <a class="svc-go" href="?for=agency#calc">여행사 견적 계산하기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
         </article>
@@ -1792,9 +1797,9 @@ main{counter-reset:sec}
           </div>
           <p class="svc-hook"><b>행사 준비는 맡기시고, 퇴근하시죠</b><span>한 사람 몫씩 빠짐없이 챙겨 드립니다. 견적서는 바로 출력해 품의에 쓰실 수 있습니다.</span></p>
           <details class="svc-more"><summary>자세히 보기</summary><ul>
-            <li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 11.5l4 4 8-9"/></svg><b>단체여행 물품 준비 대행</b><span>직원이나 교사가 따로 시간을 내지 않아도 됩니다.</span></li>
-            <li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 11.5l4 4 8-9"/></svg><b>인원별 개별 포장</b><span>한 사람 몫씩 파우치에 담아 바로 나눠 줄 수 있게 준비합니다.</span></li>
-            <li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 11.5l4 4 8-9"/></svg><b>미리 맡기고 출장 다녀오세요</b><span>출장 중이거나 연휴 다음날 출발이어도 괜찮습니다. 미리 보내 두시면 보관했다가 출발일에 맞춰 보내 드립니다.</span></li>
+            <li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 11.5l4 4 8-9"/></svg><b>단체여행 물품 준비 대행</b><span>직원·교사가 따로 시간 내지 않아도 됩니다.</span></li>
+            <li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 11.5l4 4 8-9"/></svg><b>인원별 개별 포장</b><span>1인 1파우치로 바로 나눠 줄 수 있게 준비합니다.</span></li>
+            <li><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 11.5l4 4 8-9"/></svg><b>미리 맡기고 출장 다녀오세요</b><span>미리 보내 두시면 보관했다가 출발일에 맞춰 보내 드립니다.</span></li>
           </ul></details>
           <a class="svc-go" href="?for=group#calc">회사·학교·단체 견적 계산하기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
         </article>
@@ -1809,7 +1814,7 @@ main{counter-reset:sec}
       </div>
       <div class="svc-trip">
         <h3>항공권 · 인솔 · 예약도 맡기세요<small>여행사 · 회사·학교·단체</small></h3>
-        <p>필요한 것을 눌러 문의해 주세요. 차량은 제휴 업체의 기사 포함 차량으로 연결해 드립니다.</p>
+        <p>필요한 항목을 눌러 문의하세요. 차량은 제휴 업체로 연결해 드립니다.</p>
         <p class="trip-fee">대행 수수료: 항공권 <b>10,000원~</b> · 입장권 <b>10,000원~</b> · 인솔자·가이드 1일 <b>200,000원~</b> · 맞춤 여행상품 상품가의 <b>7%~</b> · 샌딩 및 미팅 <b>50,000원~</b> · 각종 예약 <b>10,000원~</b></p>
         <div class="trip-asks"><button type="button" class="ask-btn" data-inq="g-air">항공권<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button><button type="button" class="ask-btn" data-inq="g-ticket">입장권<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button><button type="button" class="ask-btn" data-inq="g-guide">인솔자·가이드<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button><button type="button" class="ask-btn" data-inq="g-custom">맞춤 여행상품<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button><button type="button" class="ask-btn" data-inq="g-send">샌딩 및 미팅<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button><button type="button" class="ask-btn" data-inq="g-book">각종 예약<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></button></div>
       </div>
@@ -1859,19 +1864,19 @@ main{counter-reset:sec}
           <div class="step-ill" aria-hidden="true"><svg viewBox="0 0 140 96" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="40" width="22" height="40" rx="5" stroke="#AEB9D6" stroke-width="2"/><path d="M27 40v-8h12v8" stroke="#AEB9D6" stroke-width="2"/><rect x="52" y="30" width="30" height="50" rx="6" stroke="#fff" stroke-width="2.2"/><path d="M58 44h18M58 52h12" stroke="#FF6B2C" stroke-width="2.2"/><rect x="90" y="50" width="28" height="30" rx="5" stroke="#AEB9D6" stroke-width="2"/><path d="M96 58h16" stroke="#AEB9D6" stroke-width="2"/><path d="M14 84h112" stroke="#3A4C7A" stroke-width="2"/></svg></div>
           <span class="step-no">01</span>
           <h3>구성</h3>
-          <p>행사 성격과 목적지에 맞춰 필요한 물품을 정하고 준비합니다.</p>
+          <p>행사와 목적지에 맞춰 물품을 정합니다.</p>
         </li>
         <li class="step">
           <div class="step-ill" aria-hidden="true"><svg viewBox="0 0 140 96" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M30 38l40-14 40 14v36L70 88 30 74z" stroke="#fff" stroke-width="2.2"/><path d="M30 38l40 14 40-14M70 52v36" stroke="#AEB9D6" stroke-width="2"/><path d="M50 31l40 14" stroke="#FF6B2C" stroke-width="2.2"/><rect x="58" y="62" width="24" height="12" rx="3" stroke="#FF6B2C" stroke-width="2"/></svg></div>
           <span class="step-no">02</span>
           <h3>포장 · 분류</h3>
-          <p>1인 1파우치로 포장하고 조·차량·객실 등 원하는 기준으로 분류합니다.</p>
+          <p>1인 1파우치로 포장하고 조·차량·객실별로 나눕니다.</p>
         </li>
         <li class="step">
           <div class="step-ill" aria-hidden="true"><svg viewBox="0 0 140 96" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M14 40h58v34H14zM72 50h22l14 14v10H72" stroke="#fff" stroke-width="2.2"/><circle cx="32" cy="76" r="7" stroke="#AEB9D6" stroke-width="2"/><circle cx="90" cy="76" r="7" stroke="#AEB9D6" stroke-width="2"/><path d="M96 26l26-8-6 16-8-2-4 8-2-8z" stroke="#FF6B2C" stroke-width="2"/></svg></div>
           <span class="step-no">03</span>
           <h3>보관 · 발송 · 샌딩</h3>
-          <p>출발일까지 보관했다가 택배로 보내거나, 공항에서 직접 전달해 드립니다.</p>
+          <p>출발일까지 보관 후 택배 발송 또는 공항 전달.</p>
         </li>
       </ol>
     </div>
@@ -1883,7 +1888,7 @@ main{counter-reset:sec}
         <div class="sec-head">
           <span class="kicker">진행 실적</span>
           <h2 class="h-sec" id="works-title">단체여행 현장에서 쌓은 경험</h2>
-          <p class="lead">TRIPACK을 만든 팀이 직접 기획하고 운영한 단체여행 중 대표 사례입니다. 고객사 이름은 공개하지 않습니다.</p>
+          <p class="lead">TRIPACK 팀이 직접 운영한 대표 사례입니다. 고객사 이름은 가립니다.</p>
         </div>
         <div class="stats num" id="workStats"></div>
       </div>
@@ -2038,19 +2043,17 @@ main{counter-reset:sec}
       <div class="about-copy">
         <span class="kicker">회사 소개</span>
         <h2 class="sr" id="about-title">회사 소개</h2>
-        <p class="statement">해외 1,000건, 국내 500건이 넘는<br><em>샌딩 경험</em>을 가진 전문가들이 함께합니다.</p>
-        <p><strong>TRIPACK</strong>은 2016년부터 해외·국내 단체여행을 운영해 온 여행사가 만든 서비스입니다. 수많은 출국 현장을 지켜 온 전문가들이 무엇이 빠지면 안 되는지 잘 알기에, 믿고 맡기셔도 됩니다.</p>
-        <p>맡겨 주신 일은 마지막 한 분이 파우치를 받아 들 때까지 저희 일입니다.</p>
+        <p class="statement">출국 현장을 아는 <em>전문가들이</em><br>직접 준비합니다.</p>
+        <div class="stats about-stats num">
+          <div class="stat hl"><b>2016</b><span>단체여행 운영 시작</span></div>
+          <div class="stat"><b>1,000<small>건+</small></b><span>해외 샌딩</span></div>
+          <div class="stat"><b>500<small>건+</small></b><span>국내 샌딩</span></div>
+          <div class="stat"><b>365<small>일</small></b><span>공항 샌딩</span></div>
+        </div>
+        <p><strong>TRIPACK</strong>은 단체여행을 오래 운영해 온 여행사가 만든 서비스입니다. 마지막 한 분이 파우치를 받을 때까지 책임집니다.</p>
       </div>
       <div class="about-side">
         <div class="about-photo"><img loading="lazy" decoding="async" src="assets/pouch@2x.jpg" width="960" height="770" alt="TRIPACK 투명 파우치와 견과류, 물티슈, 세면용품"></div>
-        <div class="kits promise">
-          <h3>믿고 맡기셔도 되는 이유</h3>
-          <div class="kit-row"><b>풍부한 경험</b><span>2016년부터 단체여행을 운영해 온 전문가들이 직접 준비합니다.</span></div>
-          <div class="kit-row"><b>끝까지 책임</b><span>접수부터 포장, 분류, 공항 전달까지 한 사람 몫도 빠짐없이 확인합니다.</span></div>
-          <div class="kit-row"><b>언제든 샌딩</b><span>주말·공휴일·새벽 출국도 공항에서 직접 전달합니다.</span></div>
-          <div class="kit-row"><b>안심 보관</b><span>미리 보내 두신 물품은 출발일까지 TRIPACK이 책임지고 보관합니다.</span></div>
-        </div>
       </div>
     </div>
   </section>
@@ -2063,17 +2066,12 @@ main{counter-reset:sec}
         <p class="lead">더 궁금한 점은 대표전화 <span class="num">02-387-8445</span>로 문의해 주세요.</p>
       </div>
       <div class="faq" id="faqList">
-        <details><summary>인원이 적어도 맡길 수 있나요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>네. 1명부터 맡길 수 있습니다. 단순 포장은 1인 1,000원이며, 30명 미만은 최소 작업비 30,000원이 적용됩니다.</p></details>
-        <details><summary>주말이나 공휴일 출발도 되나요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>네. 공항 샌딩은 1년 365일 가능합니다. 출장이나 연휴로 준비할 시간이 없으시면 물품을 미리 보내 두세요. 보관했다가 출발일에 맞춰 공항에서 전달하거나, 택배 배송 일정에 맞춰 미리 발송해 드립니다.</p></details>
-        <details><summary>언제까지 맡겨야 하나요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>출발 5일 전(D-5)까지 접수하시면 일반 작업으로 진행합니다. 그 이후 접수는 급행 작업으로 진행하며 총액의 150%로 계산됩니다.</p></details>
-        <details><summary>계산기 금액이 최종 금액인가요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>예상 금액입니다. ~ 표시 항목은 최소금액으로 계산되고, 물품 제작비는 포함되지 않습니다. 최종 견적은 작업 내용을 확인한 뒤 확정해 드립니다.</p></details>
-        <details><summary>공항에서 직접 받아볼 수 있나요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>네. 공항 샌딩(50,000원부터, 샌딩백 포함)을 선택하시면 출국일에 맞춰 공항에서 포장한 물품을 직접 전달합니다. 선택하지 않으시면 포장한 물품은 택배로 보내 드리며, 택배비는 별도입니다.</p></details>
-        <details><summary>목적지에 맞는 준비물도 골라 주나요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>네. 국가별로 필요한 준비물을 구성해 키트로 만들어 드립니다. 원하는 물품이 있으면 요청사항에 적어 주세요.</p></details>
-        <details data-promo><summary>첫 의뢰 할인은 어떻게 적용되나요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>오픈 기념으로 2026년 12월 31일까지 처음 의뢰하시는 고객사는 견적 총액에서 30% 할인해 드립니다. 계산기에서 "첫 의뢰입니다"를 선택하면 할인된 금액을 확인할 수 있습니다.</p></details>
-        <details><summary>결제는 어떻게 하나요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>현금과 카드 모두 가능하며 금액은 같습니다. 안내해 드리는 금액은 모두 VAT 포함입니다.</p></details>
-        <details><summary>취소하면 비용이 얼마나 드나요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>출발 5일 전까지 취소하시면 견적 금액의 50%, 그 이후에는 100%가 청구됩니다.</p></details>
-        <details><summary>물품은 어떻게 보내면 되나요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>택배, 퀵, 용달 등 편한 방법으로 보내 주시면 됩니다. 직접 픽업이나 원하는 장소로 드랍도 가능하며, 이 경우 실비가 별도로 발생합니다.</p></details>
-        <details><summary>파손이나 분실이 생기면 어떻게 하나요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>택배 배송 중 생긴 파손·분실은 택배사를 통해 처리됩니다. TRIPACK 보관 서비스를 이용하시는 동안 보관 중인 물품은 TRIPACK이 책임집니다.</p></details>
+        <details><summary>언제까지 맡겨야 하나요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>출발 5일 전까지 접수하시면 일반 작업, 그 이후는 급행 작업(총액의 150%)으로 진행합니다.</p></details>
+        <details><summary>계산기 금액이 최종 금액인가요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>예상 금액입니다. ~ 표시 항목은 최소금액 기준이며 물품 제작비·택배비는 별도입니다. 작업 내용을 확인한 뒤 확정해 드립니다.</p></details>
+        <details data-promo><summary>첫 의뢰 할인은 어떻게 받나요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>2026년 12월 31일 의뢰까지, 처음 의뢰하시면 견적 총액에서 30% 할인해 드립니다. 계산기에서 "첫 의뢰입니다"를 고르세요.</p></details>
+        <details><summary>결제와 취소는 어떻게 되나요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>현금·카드 모두 같은 금액이며 VAT 포함입니다. 취소는 출발 5일 전까지 견적 금액의 50%, 그 이후 100%가 청구됩니다.</p></details>
+        <details><summary>물품은 어떻게 보내면 되나요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>택배·퀵·용달 등 편한 방법으로 보내 주세요. 직접 픽업이나 원하는 장소 드랍은 실비가 별도입니다.</p></details>
+        <details><summary>파손이나 분실이 생기면요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>배송 중 생긴 일은 택배사를 통해 처리되고, 보관 중인 물품은 TRIPACK이 책임집니다.</p></details>
         <button type="button" class="btn btn-line faq-more" id="faqMore"></button>
       </div>
     </div>

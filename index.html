@@ -1738,7 +1738,6 @@ main{counter-reset:sec}
           <div class="price-main"><small>단순 포장 1인</small><strong class="num">1,000<span>원부터</span></strong></div>
           <div class="price-meta"><span>최소 작업비 <b class="num">30,000원</b></span><span>일반 접수 <b>출발 5일 전</b>까지</span></div>
         </div>
-        <p class="promo" data-promo><span class="pct num">30%</span>오픈 기념, 첫 의뢰 할인<small class="num">2026년 12월 31일 의뢰까지</small></p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#calc">견적 바로 계산하기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
           <a class="btn btn-line" href="#calc">요금 보기</a>
@@ -1750,8 +1749,7 @@ main{counter-reset:sec}
         <div class="float float-quote" aria-hidden="true">
           <span class="lbl">예시 견적 · 단순 포장 45명</span>
           <div class="row"><span>1,000원 × 45명</span><span class="num">45,000원</span></div>
-          <div class="row" data-promo style="color:var(--orange-deep);font-weight:700"><span>첫 의뢰 30% 할인</span><span class="num">-13,500원</span></div>
-          <div class="sum"><span class="lbl">예상 금액</span><strong class="num" id="heroSum">31,500원</strong></div>
+          <div class="sum"><span class="lbl">예상 금액</span><strong class="num" id="heroSum">45,000원</strong></div>
         </div>
       </div>
     </div>
@@ -1919,7 +1917,6 @@ main{counter-reset:sec}
         <h2 class="h-sec" id="calc-title">견적 바로 계산하기</h2>
         <p class="lead">항목을 고르면 예상 금액이 바로 나오고, 그대로 의뢰할 수 있습니다.</p>
       </div>
-      <p class="promo pricing-promo" data-promo><span class="pct num">30%</span>오픈 기념 첫 의뢰 할인<small class="num">2026년 12월 31일 의뢰까지 · 견적 총액에서 할인</small></p>
       <div class="live" id="live" hidden aria-labelledby="live-title">
         <div class="live-head">
           <h3 id="live-title"><i class="live-dot" aria-hidden="true"></i>실시간 의뢰 현황</h3>
@@ -1988,7 +1985,7 @@ main{counter-reset:sec}
             <div class="rows num" id="rows"></div>
             <p class="min-note" id="minNote" hidden>30명 미만은 최소 작업비 30,000원이 적용됩니다.</p>
             <p class="min-note" id="rushNote" hidden></p>
-            <div class="total"><span>예상 총금액</span><div class="t-amt"><s class="num" id="totalOrig" hidden></s><strong class="num" id="total">45,000원</strong></div></div>
+            <div class="total"><span>예상 총금액</span><div class="t-amt"><strong class="num" id="total">45,000원</strong></div></div>
             <p class="fine" id="fine"></p>
             <a class="btn btn-accent" href="#quote" id="toQuote">이 견적으로 의뢰하기<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
             <button type="button" class="btn btn-print" id="printQuote">견적서 출력 · PDF 저장</button>
@@ -2068,7 +2065,6 @@ main{counter-reset:sec}
       <div class="faq" id="faqList">
         <details><summary>언제까지 맡겨야 하나요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>출발 5일 전까지 접수하시면 일반 작업, 그 이후는 급행 작업(총액의 150%)으로 진행합니다.</p></details>
         <details><summary>계산기 금액이 최종 금액인가요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>예상 금액입니다. ~ 표시 항목은 최소금액 기준이며 물품 제작비·택배비는 별도입니다. 작업 내용을 확인한 뒤 확정해 드립니다.</p></details>
-        <details data-promo><summary>첫 의뢰 할인은 어떻게 받나요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>2026년 12월 31일 의뢰까지, 처음 의뢰하시면 견적 총액에서 30% 할인해 드립니다. 계산기에서 "첫 의뢰입니다"를 고르세요.</p></details>
         <details><summary>결제와 취소는 어떻게 되나요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>현금·카드 모두 같은 금액이며 VAT 포함입니다. 취소는 출발 5일 전까지 견적 금액의 50%, 그 이후 100%가 청구됩니다.</p></details>
         <details><summary>물품은 어떻게 보내면 되나요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>택배·퀵·용달 등 편한 방법으로 보내 주세요. 직접 픽업이나 원하는 장소 드랍은 실비가 별도입니다.</p></details>
         <details><summary>파손이나 분실이 생기면요?<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></summary><p>배송 중 생긴 일은 택배사를 통해 처리되고, 보관 중인 물품은 TRIPACK이 책임집니다.</p></details>
@@ -2111,7 +2107,6 @@ const PRICING = {
     { id: "simple", label: "단순 포장", desc: "동일 구성품 · 기본 투입 · 완성 포장", perPerson: 1000, minimumFee: 30000 },
     { id: "custom", label: "개인별 맞춤 분류", desc: "이름별 구성·라벨 (단순 포장 요금 대신 적용)", perPerson: null }
   ],
-  promo: { rate: 0.3, until: "2026-12-31", label: "첫 의뢰 할인" },  // 오픈 기념: 첫 의뢰 30% 할인, 이 날짜 의뢰까지
   leadDays: 5,     // 출발 5일 전(D-5)까지 일반 접수
   rushRate: 1.5,   // 급행: 총액의 150% (추가금 = 합계 × 0.5)
   options: [
@@ -2132,8 +2127,7 @@ const LIVE = { endpoint: "https://script.google.com/macros/s/AKfycbw8HjSLiCoQrkU
 
 const won = n => Math.round(n).toLocaleString("ko-KR") + "원";
 const $ = id => document.getElementById(id);
-const promoActive = () => { const d = daysUntil(PRICING.promo.until); return d != null && d >= 0; };
-const state = { firstOrder: true, people: 45, type: "여행사", packing: "simple", picked: new Set(), rushManual: false, months: 1, depart: "" };
+const state = { people: 45, type: "여행사", packing: "simple", picked: new Set(), rushManual: false, months: 1, depart: "" };
 
 function tagFor(o){
   if (o.price == null) return "별도 견적";
@@ -2147,16 +2141,10 @@ function renderControls(){
   const rush = `<label class="opt rush" for="opt-rush">
       <input type="checkbox" id="opt-rush">
       <div><b>급행 작업</b><span id="rushDesc">출발 ${PRICING.leadDays}일 이내 접수</span></div><em>총액의 ${Math.round(PRICING.rushRate * 100)}%</em></label>`;
-  const pct = Math.round(PRICING.promo.rate * 100);
-  const first = promoActive() ? `<label class="opt first" for="opt-first">
-      <input type="checkbox" id="opt-first" checked>
-      <div><b>첫 의뢰입니다</b><span>오픈 기념 할인 · ${PRICING.promo.until.replace(/-/g, ".")} 의뢰까지</span></div><em>총액 ${pct}% 할인</em></label>` : "";
-  $("opts").innerHTML = first + rush + PRICING.options.map(o => `<label class="opt" for="opt-${o.id}">
+  $("opts").innerHTML = rush + PRICING.options.map(o => `<label class="opt" for="opt-${o.id}">
       <input type="checkbox" id="opt-${o.id}" value="${o.id}">
       <div><b>${o.label}</b>${o.en ? `<i class="en" lang="en">${o.en}</i>` : ""}<span>${o.desc}</span></div><em>${tagFor(o)}</em></label>`).join("");
   $("opt-rush").addEventListener("change", e => { state.rushManual = e.target.checked; calc(); });
-  if ($("opt-first")) $("opt-first").addEventListener("change", e => { state.firstOrder = e.target.checked; calc(); });
-  if (!promoActive()){ document.querySelectorAll("[data-promo]").forEach(el => el.hidden = true); $("heroSum").textContent = "45,000원"; }
   PRICING.options.forEach(o => $("opt-" + o.id).addEventListener("change", e => {
     e.target.checked ? state.picked.add(o.id) : state.picked.delete(o.id);
     if (o.id === "store") $("storeMonths").hidden = !e.target.checked;
@@ -2200,18 +2188,12 @@ function compute(){
     rows.push({ label: `급행 추가금 (${Math.round((PRICING.rushRate - 1) * 100)}%)`, value: won(rushAmt) + (hasFrom ? "~" : "") });
   }
   const gross = subtotal + rushAmt;
-  const discount = state.firstOrder && promoActive() && gross > 0 ? Math.round(gross * PRICING.promo.rate / 10) * 10 : 0;
-  if (discount){
-    rows.push({ label: "할인 전 합계", value: won(gross) + (hasFrom ? "~" : ""), sub: true });
-    rows.push({ label: `${PRICING.promo.label} (${Math.round(PRICING.promo.rate * 100)}%)`, value: "-" + won(discount), promo: true });
-  }
-  return { rows, pending, subtotal, rushAmt, gross, discount, total: gross - discount, hasFrom, minApplied, rush, rushForced, d };
+  return { rows, pending, subtotal, rushAmt, gross, total: gross, hasFrom, minApplied, rush, rushForced, d };
 }
 
 function summaryText(r){
   const pk = PRICING.packing.find(p => p.id === state.packing);
   const lines = [`고객 유형: ${state.type}`, `포장 방식: ${pk.label}`, `작업 인원: ${state.people.toLocaleString("ko-KR")}명`];
-  if (r.discount) lines.push(`할인: 오픈 기념 ${PRICING.promo.label} ${Math.round(PRICING.promo.rate * 100)}% 적용`);
   if (state.depart) lines.push(`출발 예정일: ${state.depart} (${r.rush ? "급행" : "일반"} 접수)`);
   else if (r.rush) lines.push("접수: 급행");
   r.rows.forEach(x => lines.push(`· ${x.label}: ${x.value}`));
@@ -2233,12 +2215,11 @@ function calc(){
   $("tType").textContent = state.type;
   $("tPeople").textContent = state.people.toLocaleString("ko-KR") + "명";
   $("tRush").textContent = r.rush ? "급행" : "일반";
-  $("rows").innerHTML = r.rows.map(x => `<div class="row${x.muted || x.sub ? " muted" : ""}${x.promo ? " promo-row" : ""}"><span>${x.label}</span><span>${x.value}</span></div>`).join("");
+  $("rows").innerHTML = r.rows.map(x => `<div class="row${x.muted || x.sub ? " muted" : ""}"><span>${x.label}</span><span>${x.value}</span></div>`).join("");
   $("minNote").hidden = !r.minApplied;
   $("rushNote").hidden = !r.rush;
   $("rushNote").textContent = `급행 작업: 총액의 ${Math.round(PRICING.rushRate * 100)}%로 계산됩니다.`;
   $("total").textContent = totalText; $("mTotal").textContent = totalText;
-  $("totalOrig").hidden = !r.discount; $("totalOrig").textContent = r.discount ? won(r.gross) + (r.hasFrom ? "~" : "") : "";
   const fine = [];
   if (r.hasFrom) fine.push("~ 표시 항목은 최소금액으로 계산했습니다.");
   if (r.pending.length) fine.push(`${r.pending.join(", ")}은(는) 별도 견적입니다.`);
@@ -2276,11 +2257,10 @@ function buildQuoteDoc(){
   const r = compute(), pk = PRICING.packing.find(p => p.id === state.packing);
   const t = new Date(), today = `${t.getFullYear()}. ${t.getMonth() + 1}. ${t.getDate()}.`;
   const org = $("q-org").value.trim(), name = $("q-name").value.trim();
-  const rows = r.rows.map(x => `<tr class="${x.sub ? "sub" : ""}${x.promo ? " disc" : ""}"><td>${esc(x.label)}</td><td>${esc(x.value)}</td></tr>`).join("");
+  const rows = r.rows.map(x => `<tr class="${x.sub ? "sub" : ""}"><td>${esc(x.label)}</td><td>${esc(x.value)}</td></tr>`).join("");
   const notes = ["모든 금액은 VAT 포함이며, 현금과 카드 결제 금액이 같습니다."];
   if (r.hasFrom) notes.push("~ 표시 항목은 최소금액으로 계산했습니다.");
   if (r.pending.length) notes.push(`${r.pending.join(", ")}은(는) 별도 견적입니다.`);
-  if (r.discount) notes.push(`오픈 기념 첫 의뢰 할인 ${Math.round(PRICING.promo.rate * 100)}%가 적용된 금액입니다 (${PRICING.promo.until.replace(/-/g, ".")} 의뢰까지).`);
   notes.push((state.picked.has("sending") ? "" : "택배비는 별도입니다. ") + "물품 제작비는 포함되지 않습니다. 이 견적서는 사이트 계산기로 산출한 예상 견적이며, 최종 금액은 작업 내용 확인 후 확정됩니다.");
   notes.push("취소 시 출발 5일 전까지 견적 금액의 50%, 이후 100%가 청구됩니다.");
   $("qdoc").innerHTML = `
